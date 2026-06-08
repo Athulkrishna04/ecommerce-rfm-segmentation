@@ -1,0 +1,497 @@
+order_id,customer_id,order_date,product_category,product_name,quantity,unit_price_usd,unit_price_inr,discount,net_revenue_inr,payment_method,delivery_status,return_flag,region,customer_since,customer_segment
+ORD-00001,CUS-0056,2022-10-22,Sports,Cricket Bat,9,797.21,66567.04,0.7979999999999999,121018.88,UPI,Delayed,False,East,2023-06-12,Budget
+ORD-00002,CUS-0054,2024-01-25,Books,Deep Work,2,1192.625,99584.19,0.745,50787.94,Debit Card,Unknown,False,Central,2019-05-10,Premium
+ORD-00003,CUS-0196,2023-07-28,Sports,Football,10,95.9,8007.65,0.131,69586.48,Net Banking,Returned,True,East,2019-07-23,New
+ORD-00004,CUS-0091,2022-02-04,Electronics,Laptop Stand,6,939.55,78452.42,0.12,414228.78,Wallet,Shipped,True,North,2018-04-19,Unknown
+ORD-00005,CUS-0050,2024-06-21,Toys,Puzzle 1000pc,10,1576.88,131669.48,0.15,1119190.58,UPI,Delivered,True,South,2018-12-23,Premium
+ORD-00006,CUS-0135,2023-07-31,Toys,Remote Car,8,1530.16,127768.36,0.929,72572.43,Credit Card,Shipped,False,West,2023-04-21,Standard
+ORD-00007,CUS-0066,2022-11-29,Sports,Cricket Bat,8,1660.38,138641.73,0.2,887307.07,Credit Card,Shipped,True,West,2019-12-26,Standard
+ORD-00008,CUS-0151,2024-07-08,Health,Massage Gun,3,765.36,63907.56,0.33,128454.2,Wallet,Cancelled,True,North,2022-01-11,New
+ORD-00009,CUS-0081,2024-04-05,Electronics,Wireless Earbuds,2,33.25,2776.38,0.28,3997.99,Net Banking,Delayed,False,West,2019-12-23,Standard
+ORD-00010,CUS-0182,2022-09-24,Electronics,Wireless Earbuds,7,316.16,26399.36,0.41,109029.36,Cash On Delivery,Delayed,True,North,2022-09-16,Budget
+ORD-00011,CUS-0032,2022-10-08,Books,Data Science Basics,9,711.67,59424.44,0.08,492034.36,Credit Card,Returned,False,West,2020-05-09,Premium
+ORD-00012,CUS-0102,2022-09-02,Books,Atomic Habits,9,1786.43,149166.9,0.19,1087426.7,Debit Card,Cancelled,True,North,2018-01-21,New
+ORD-00013,CUS-0187,2022-07-08,Home & Kitchen,Coffee Maker,1,545.35,45536.72,0.06,42804.52,Debit Card,Delayed,True,West,2022-07-08,New
+ORD-00014,CUS-0057,2024-08-29,Health,Yoga Mat,1,1067.12,89104.52,0.31,61482.12,Wallet,Shipped,True,Central,2021-12-24,New
+ORD-00015,CUS-0037,2022-04-08,Sports,Badminton Set,6,911.56,76115.26,0.44,255747.27,Debit Card,Delivered,False,West,2020-06-01,Standard
+ORD-00016,CUS-0027,2022-05-17,Sports,Tennis Racket,4,911.56,76115.26,0.16,255747.27,Debit Card,Delayed,True,South,2020-02-08,Standard
+ORD-00017,CUS-0024,2022-02-16,Electronics,Wireless Earbuds,8,939.55,78452.42,0.38,389124.0,Wallet,Delayed,True,West,2019-05-10,Premium
+ORD-00018,CUS-0025,2024-09-12,Toys,Remote Car,9,676.06,56451.01,0.47,269271.32,UPI,Delivered,False,West,2018-07-04,Standard
+ORD-00019,CUS-0183,2023-06-23,Health,Vitamin C 1000mg,10,1508.73,125978.96,0.06,1184202.22,Cash On Delivery,Shipped,True,Central,2023-12-18,Standard
+ORD-00020,CUS-0154,2023-02-04,Electronics,Laptop Stand,4,294.57,24596.6,0.17,81660.71,Wallet,Unknown,False,North,2018-02-01,Standard
+ORD-00022,CUS-0135,2023-04-21,Health,Yoga Mat,9,287.56,24011.26,0.22,168559.05,UPI,Shipped,True,South,2022-09-09,Standard
+ORD-00023,CUS-0120,2022-09-29,Toys,Remote Car,7,1839.69,153614.12,0.13,935509.99,Net Banking,Delivered,False,North,2018-07-19,Standard
+ORD-00024,CUS-0185,2024-01-03,Toys,Board Game,10,676.06,56451.01,0.24,429027.68,Credit Card,Cancelled,False,East,2020-09-07,Premium
+ORD-00025,CUS-0032,2023-02-19,Sports,Gym Gloves,3,511.24,42688.54,0.15,108855.78,Net Banking,Cancelled,True,South,2020-05-16,Budget
+ORD-00026,CUS-0140,2024-04-01,Toys,Board Game,9,695.48,58072.58,0.34,344951.13,Credit Card,Returned,True,West,2020-07-13,Budget
+ORD-00027,CUS-0013,2024-08-14,Home & Kitchen,Chopping Board,10,1436.12,119916.02,0.19,971319.76,Credit Card,Shipped,False,North,2023-06-19,Premium
+ORD-00028,CUS-0156,2022-06-12,Health,Massage Gun,8,1067.12,89104.52,0.3,498985.31,Credit Card,Cancelled,True,South,2018-09-11,Premium
+ORD-00029,CUS-0051,2022-01-22,Home & Kitchen,Blender,3,545.35,45536.72,0.09,124315.25,Credit Card,Pending,True,South,2018-08-27,Standard
+ORD-00030,CUS-0062,2022-12-03,Electronics,USB Hub,9,939.55,78452.42,0.27,515432.4,UPI,Returned,True,West,2020-01-23,Premium
+ORD-00031,CUS-0152,2022-10-06,Toys,LEGO Set,5,426.07,35576.84,0.0,177884.2,Debit Card,Pending,True,East,2021-10-31,Unknown
+ORD-00032,CUS-0024,2022-12-01,Sports,Cricket Bat,6,1800.94,150378.49,0.48,469180.89,Wallet,Returned,True,North,2019-02-12,Standard
+ORD-00033,CUS-0162,2024-02-17,Health,Protein Powder,5,1067.12,89104.52,0.17,369783.76,Credit Card,Returned,False,East,2019-08-22,New
+ORD-00034,CUS-0174,2023-03-25,Books,Atomic Habits,1,1729.66,144426.61,0.11,128539.68,Debit Card,Unknown,True,South,2021-10-26,Standard
+ORD-00035,CUS-0051,2023-03-05,Health,Massage Gun,2,138.0,11523.0,0.066,21524.96,Credit Card,Shipped,False,North,2021-02-24,Premium
+ORD-00036,CUS-0127,2023-10-13,Health,Massage Gun,9,1067.12,89104.52,0.37,505222.63,Wallet,Shipped,True,East,2018-09-20,New
+ORD-00037,CUS-0056,2024-08-15,Clothing,Running Shoes,3,1282.865,107119.23,0.06,302076.23,Credit Card,Pending,False,North,2022-02-18,Premium
+ORD-00038,CUS-0035,2023-12-08,Toys,Board Game,3,555.18,46357.53,0.47,73708.47,Cash On Delivery,Returned,False,West,2021-06-20,Budget
+ORD-00039,CUS-0104,2022-09-06,Health,Yoga Mat,8,1067.12,89104.52,0.46,384931.53,Cash On Delivery,Pending,False,North,2023-01-16,Budget
+ORD-00040,CUS-0165,2023-03-23,Sports,Badminton Set,3,911.56,76115.26,0.151,193865.57,Credit Card,Unknown,False,East,2022-06-17,Budget
+ORD-00041,CUS-0083,2022-02-06,Books,Python Cookbook,1,1192.625,99584.19,0.48,51783.78,Net Banking,Cancelled,False,East,2018-01-02,Premium
+ORD-00042,CUS-0058,2023-08-31,Electronics,Wireless Earbuds,1,301.25,25154.38,0.08,23142.03,Credit Card,Returned,False,Central,2021-11-10,Standard
+ORD-00043,CUS-0011,2023-06-26,Books,Python Cookbook,3,1192.625,99584.19,0.727,81559.45,Wallet,Shipped,False,South,2019-07-14,Premium
+ORD-00044,CUS-0105,2022-04-11,Clothing,Denim Jeans,9,353.16,29488.86,0.325,179144.82,Cash On Delivery,Delayed,True,North,2018-12-06,Premium
+ORD-00045,CUS-0009,2023-10-24,Books,Data Science Basics,4,1192.625,99584.19,0.32899999999999996,267283.97,Credit Card,Delayed,True,West,2023-04-04,Budget
+ORD-00046,CUS-0186,2022-10-16,Electronics,Smart Watch,10,1329.62,111023.27,0.31,766060.56,Debit Card,Cancelled,False,South,2023-12-30,Budget
+ORD-00047,CUS-0020,2023-08-26,Books,Deep Work,5,1192.625,99584.19,0.34,328627.83,Credit Card,Pending,False,Central,2021-03-12,Budget
+ORD-00048,CUS-0022,2022-03-30,Clothing,Winter Jacket,9,1282.865,107119.23,0.07,896587.96,Debit Card,Shipped,False,South,2022-03-24,Premium
+ORD-00049,CUS-0193,2024-06-02,Sports,Cricket Bat,3,911.56,76115.26,0.05,216928.49,Cash On Delivery,Returned,False,South,2022-05-13,New
+ORD-00050,CUS-0157,2023-08-07,Sports,Badminton Set,4,1582.55,132142.92,0.49,269571.56,Cash On Delivery,Shipped,False,North,2020-09-30,New
+ORD-00051,CUS-0195,2023-04-30,Books,Data Science Basics,3,1192.625,99584.19,0.09300000000000001,270968.58,Cash On Delivery,Cancelled,True,East,2018-02-22,Budget
+ORD-00052,CUS-0130,2023-02-24,Clothing,Cotton T-Shirt,3,1139.51,95149.08,0.03,276883.82,Credit Card,Pending,False,Central,2021-04-26,Standard
+ORD-00053,CUS-0128,2022-07-28,Toys,Puzzle 1000pc,1,1873.88,156468.98,0.845,24252.69,Credit Card,Delayed,False,South,2020-03-13,New
+ORD-00054,CUS-0195,2024-08-21,Toys,Doll House,5,676.06,56451.01,0.02,276609.95,Credit Card,Delivered,True,South,2019-03-04,Premium
+ORD-00055,CUS-0084,2022-08-10,Sports,Cricket Bat,2,911.56,76115.26,0.3,106561.36,Debit Card,Delivered,True,East,2023-01-23,New
+ORD-00056,CUS-0100,2024-08-06,Electronics,Wireless Earbuds,5,939.55,78452.42,0.22,305964.44,Net Banking,Pending,True,South,2022-10-19,Budget
+ORD-00057,CUS-0025,2024-11-17,Clothing,Cotton T-Shirt,5,1282.865,107119.23,0.13,465968.65,Debit Card,Returned,True,North,2022-10-20,Standard
+ORD-00058,CUS-0119,2023-01-18,Sports,Gym Gloves,8,38.73,3233.96,0.221,20154.04,Wallet,Cancelled,False,Central,2018-08-28,Premium
+ORD-00059,CUS-0129,2022-01-29,Electronics,USB Hub,5,939.55,78452.42,0.39,239279.88,Wallet,Cancelled,False,North,2019-12-26,Budget
+ORD-00060,CUS-0105,2022-07-08,Books,Data Science Basics,4,1186.89,99105.32,0.727,108223.01,Cash On Delivery,Pending,False,South,2022-09-09,Standard
+ORD-00062,CUS-0185,2023-02-01,Sports,Football,9,911.56,76115.26,0.06,643935.1,Net Banking,Pending,True,South,2019-10-18,Standard
+ORD-00063,CUS-0135,2024-11-29,Electronics,Smart Watch,2,1610.68,134491.78,0.305,186943.57,Wallet,Pending,False,Central,2018-12-21,New
+ORD-00064,CUS-0003,2022-12-18,Books,Data Science Basics,2,956.93,79903.66,0.461,86136.15,Wallet,Shipped,False,South,2023-07-05,Premium
+ORD-00065,CUS-0003,2023-11-28,Sports,Cricket Bat,7,1623.35,135549.72,0.21,749589.95,Debit Card,Cancelled,False,South,2018-08-14,Standard
+ORD-00066,CUS-0048,2024-06-15,Health,Yoga Mat,6,1067.12,89104.52,0.17,443740.51,Wallet,Pending,False,South,2018-10-31,New
+ORD-00067,CUS-0054,2024-05-22,Health,Vitamin C 1000mg,10,1952.91,163067.99,0.26,1206703.13,Cash On Delivery,Pending,True,West,2018-09-03,New
+ORD-00068,CUS-0007,2023-05-13,Electronics,Smart Watch,10,939.55,78452.42,0.11,698226.54,Wallet,Delivered,False,South,2019-06-25,Budget
+ORD-00069,CUS-0008,2024-11-21,Clothing,Cotton T-Shirt,4,196.71,16425.28,0.26,48618.83,UPI,Delayed,True,South,2018-10-11,Standard
+ORD-00070,CUS-0151,2023-10-15,Health,Protein Powder,1,303.59,25349.76,0.04,24335.77,Cash On Delivery,Pending,True,Central,2022-05-20,New
+ORD-00071,CUS-0028,2022-03-01,Clothing,Winter Jacket,3,1881.9,157138.65,0.34,311134.53,UPI,Delivered,True,East,2022-12-15,Standard
+ORD-00072,CUS-0086,2023-04-14,Electronics,Laptop Stand,1,939.55,78452.42,0.91,7060.72,Net Banking,Delayed,True,East,2022-05-02,Premium
+ORD-00073,CUS-0107,2024-07-09,Electronics,Smart Watch,3,939.55,78452.42,0.49,120032.2,UPI,Delivered,True,South,2022-10-18,Premium
+ORD-00074,CUS-0029,2024-06-10,Health,Protein Powder,1,1067.12,89104.52,0.475,46779.87,Credit Card,Cancelled,True,East,2021-10-05,Budget
+ORD-00075,CUS-0141,2024-05-27,Sports,Gym Gloves,4,911.56,76115.26,0.27,222256.56,Credit Card,Pending,True,Central,2019-07-09,Premium
+ORD-00076,CUS-0033,2022-09-01,Toys,Board Game,1,435.16,36335.86,0.078,33501.66,Debit Card,Delivered,True,East,2020-03-23,Budget
+ORD-00077,CUS-0153,2024-09-06,Home & Kitchen,Coffee Maker,5,545.35,45536.72,0.4,136610.16,UPI,Delivered,True,Central,2019-05-20,Standard
+ORD-00078,CUS-0135,2024-04-04,Toys,LEGO Set,3,466.49,38951.92,0.27,85304.7,UPI,Returned,False,West,2021-12-28,Standard
+ORD-00079,CUS-0004,2023-04-29,Clothing,Cotton T-Shirt,4,1282.865,107119.23,0.43700000000000006,241232.51,Debit Card,Shipped,False,South,2019-09-29,Budget
+ORD-00080,CUS-0063,2024-11-27,Books,Atomic Habits,3,1351.53,112852.76,0.16,284388.96,Credit Card,Pending,True,Central,2024-03-25,Budget
+ORD-00081,CUS-0177,2022-02-01,Toys,LEGO Set,3,676.06,56451.01,0.16,142256.55,Net Banking,Returned,False,West,2023-10-18,Budget
+ORD-00082,CUS-0097,2022-01-05,Toys,Remote Car,8,676.06,56451.01,0.22,352254.3,Cash On Delivery,Delivered,True,South,2023-10-01,Standard
+ORD-00083,CUS-0086,2022-10-22,Toys,Doll House,8,676.06,56451.01,0.21899999999999997,352705.91,Wallet,Shipped,False,South,2022-08-24,Unknown
+ORD-00084,CUS-0121,2022-12-17,Books,Clean Code,6,708.07,59123.84,0.16,297984.15,Cash On Delivery,Delivered,False,North,2023-08-02,Budget
+ORD-00085,CUS-0164,2023-04-04,Toys,LEGO Set,3,676.06,56451.01,0.06,159191.85,Credit Card,Delayed,True,Central,2018-12-07,Standard
+ORD-00086,CUS-0180,2023-11-03,Electronics,Wireless Earbuds,2,410.02,34236.67,0.26,50670.27,Debit Card,Unknown,True,South,2019-09-16,Budget
+ORD-00087,CUS-0128,2022-06-26,Home & Kitchen,Knife Set,4,545.35,45536.72,0.479,94898.52,Cash On Delivery,Returned,True,West,2021-06-30,Premium
+ORD-00088,CUS-0068,2024-01-20,Books,Clean Code,6,660.99,55192.66,0.15,281482.57,Wallet,Delivered,True,West,2018-03-30,Budget
+ORD-00089,CUS-0187,2023-11-18,Home & Kitchen,Air Fryer,4,545.35,45536.72,0.48,94716.38,Net Banking,Cancelled,False,South,2018-04-29,Standard
+ORD-00090,CUS-0073,2024-07-05,Health,Massage Gun,1,367.47,30683.75,0.37,19330.76,Net Banking,Shipped,True,Central,2023-02-01,Premium
+ORD-00091,CUS-0153,2023-06-27,Sports,Gym Gloves,3,293.74,24527.29,0.3,51507.31,Net Banking,Pending,False,East,2020-03-10,New
+ORD-00092,CUS-0031,2022-11-04,Sports,Tennis Racket,9,246.5,20582.75,0.29,131523.77,Cash On Delivery,Shipped,False,Central,2019-09-01,Standard
+ORD-00093,CUS-0186,2024-12-06,Books,Deep Work,2,707.19,59050.37,0.49,60231.38,Cash On Delivery,Pending,True,South,2018-10-27,Standard
+ORD-00094,CUS-0107,2022-05-29,Home & Kitchen,Blender,7,545.35,45536.72,0.1,286881.34,Cash On Delivery,Delivered,False,West,2019-08-10,New
+ORD-00095,CUS-0001,2022-10-12,Electronics,USB Hub,6,939.55,78452.42,0.575,200053.67,Debit Card,Returned,True,East,2022-11-27,Premium
+ORD-00096,CUS-0159,2024-03-25,Clothing,Running Shoes,1,1282.865,107119.23,0.7879999999999999,22709.28,Debit Card,Cancelled,False,South,2023-08-20,Standard
+ORD-00097,CUS-0175,2022-03-22,Health,Vitamin C 1000mg,7,1067.12,89104.52,0.13,542646.53,Cash On Delivery,Delivered,False,West,2022-06-04,Budget
+ORD-00098,CUS-0055,2024-12-30,Sports,Gym Gloves,5,962.48,80367.08,0.574,171181.88,Wallet,Returned,False,East,2020-05-04,Premium
+ORD-00099,CUS-0101,2023-04-27,Toys,Doll House,7,676.06,56451.01,0.047,376584.69,UPI,Cancelled,False,North,2023-05-15,Unknown
+ORD-00100,CUS-0095,2023-08-15,Toys,Remote Car,4,676.06,56451.01,0.5529999999999999,100934.41,Net Banking,Pending,True,West,2020-11-22,Standard
+ORD-00101,CUS-0157,2022-02-03,Books,Atomic Habits,1,1192.625,99584.19,0.027999999999999997,96795.83,Cash On Delivery,Returned,False,South,2022-02-03,Budget
+ORD-00102,CUS-0089,2022-09-17,Toys,Doll House,1,676.06,56451.01,0.705,16653.05,Net Banking,Cancelled,False,South,2020-04-06,Standard
+ORD-00103,CUS-0035,2023-11-09,Health,Massage Gun,6,1067.12,89104.52,0.094,484372.17,Debit Card,Pending,False,Central,2023-10-12,Standard
+ORD-00104,CUS-0015,2023-04-16,Home & Kitchen,Chopping Board,10,545.35,45536.72,0.522,217665.52,Net Banking,Delivered,True,Central,2018-10-21,New
+ORD-00105,CUS-0020,2024-06-06,Toys,Board Game,4,1847.1,154232.85,0.45,339312.27,Cash On Delivery,Delayed,True,West,2020-11-05,Budget
+ORD-00106,CUS-0080,2023-05-29,Clothing,Denim Jeans,8,842.48,70347.08,0.33,377060.35,Credit Card,Delivered,False,North,2019-07-26,New
+ORD-00107,CUS-0155,2023-08-21,Home & Kitchen,Blender,8,545.35,45536.72,0.7709999999999999,83423.27,UPI,Delayed,False,West,2019-01-22,Budget
+ORD-00108,CUS-0019,2023-03-09,Sports,Football,8,856.13,71486.86,0.613,221323.32,Credit Card,Pending,False,South,2023-03-09,Standard
+ORD-00109,CUS-0032,2023-11-23,Electronics,Phone Case,6,939.55,78452.42,0.23,362450.18,Wallet,Delayed,True,West,2022-05-08,Premium
+ORD-00110,CUS-0135,2024-11-14,Books,Clean Code,7,1192.625,99584.19,0.903,67617.67,Cash On Delivery,Returned,False,East,2019-11-02,Premium
+ORD-00111,CUS-0164,2022-05-16,Books,Clean Code,10,1192.625,99584.19,0.19,806631.94,UPI,Shipped,True,East,2022-05-29,New
+ORD-00112,CUS-0198,2023-08-04,Clothing,Denim Jeans,2,1282.865,107119.23,0.57,92122.54,Cash On Delivery,Delivered,True,East,2020-01-24,Budget
+ORD-00113,CUS-0148,2024-07-14,Home & Kitchen,Air Fryer,10,545.35,45536.72,0.38,282327.66,Credit Card,Cancelled,False,West,2022-12-29,New
+ORD-00114,CUS-0074,2024-11-05,Home & Kitchen,Knife Set,9,545.35,45536.72,0.12,360650.82,Wallet,Shipped,False,East,2022-02-19,Premium
+ORD-00115,CUS-0028,2022-03-15,Home & Kitchen,Air Fryer,4,545.35,45536.72,0.3,127502.82,Wallet,Cancelled,True,South,2019-08-15,Standard
+ORD-00116,CUS-0139,2022-07-07,Sports,Gym Gloves,3,885.55,73943.42,0.07,206302.14,Debit Card,Pending,True,South,2020-01-20,New
+ORD-00117,CUS-0075,2023-01-02,Toys,Doll House,2,676.06,56451.01,0.37,71128.27,Debit Card,Pending,False,Central,2021-07-18,New
+ORD-00118,CUS-0058,2024-04-02,Clothing,Running Shoes,1,1282.865,107119.23,0.657,36741.9,Debit Card,Delivered,False,West,2020-06-22,Premium
+ORD-00119,CUS-0060,2024-03-10,Health,Resistance Bands,3,449.37,37522.39,0.8320000000000001,18911.28,Credit Card,Returned,False,Central,2023-06-26,Standard
+ORD-00120,CUS-0102,2023-06-02,Toys,Board Game,10,676.06,56451.01,0.41,333060.96,Cash On Delivery,Shipped,False,East,2022-05-26,New
+ORD-00122,CUS-0123,2024-07-14,Sports,Gym Gloves,7,911.56,76115.26,0.32,362308.64,Wallet,Shipped,False,East,2023-04-07,Standard
+ORD-00123,CUS-0088,2024-02-19,Books,Data Science Basics,2,224.69,18761.62,0.45,20637.78,Cash On Delivery,Shipped,False,West,2020-01-12,Standard
+ORD-00124,CUS-0007,2022-05-11,Health,Vitamin C 1000mg,8,928.03,77490.5,0.01,613724.76,Net Banking,Delivered,False,Central,2022-12-13,Standard
+ORD-00125,CUS-0151,2024-10-10,Toys,LEGO Set,5,856.0,71476.0,0.304,248736.48,Net Banking,Pending,True,East,2021-04-17,Premium
+ORD-00126,CUS-0036,2024-12-25,Electronics,Wireless Earbuds,7,939.55,78452.42,0.48,285566.81,Net Banking,Returned,False,East,2022-08-25,Premium
+ORD-00127,CUS-0194,2024-02-27,Books,Clean Code,10,1192.625,99584.19,0.41,587546.72,Net Banking,Returned,True,North,2019-11-06,Unknown
+ORD-00128,CUS-0105,2022-04-11,Clothing,Winter Jacket,1,1282.865,107119.23,0.4,64271.54,Wallet,Shipped,False,West,2022-03-19,Standard
+ORD-00129,CUS-0050,2024-12-06,Books,Data Science Basics,3,1192.625,99584.19,0.21,236014.53,UPI,Delivered,True,West,2019-05-08,Budget
+ORD-00130,CUS-0044,2024-10-15,Clothing,Running Shoes,10,1316.63,109938.61,0.26,813545.71,Net Banking,Unknown,False,Central,2021-06-10,Premium
+ORD-00131,CUS-0186,2022-09-23,Electronics,USB Hub,9,939.55,78452.42,0.49,360096.61,Wallet,Shipped,True,East,2019-07-20,Premium
+ORD-00132,CUS-0041,2024-11-23,Clothing,Cap,4,1282.865,107119.23,0.22399999999999998,332498.09,Debit Card,Pending,False,South,2024-11-23,Budget
+ORD-00133,CUS-0056,2023-02-06,Home & Kitchen,Chopping Board,2,545.35,45536.72,0.503,45263.5,UPI,Shipped,False,East,2022-07-19,Standard
+ORD-00134,CUS-0156,2022-03-20,Sports,Badminton Set,1,1419.53,118530.76,0.12300000000000001,103951.48,Wallet,Shipped,False,Central,2022-09-12,Budget
+ORD-00135,CUS-0155,2023-10-14,Home & Kitchen,Coffee Maker,5,545.35,45536.72,0.04,218576.26,Credit Card,Shipped,False,Central,2022-04-19,Unknown
+ORD-00136,CUS-0130,2022-01-02,Electronics,Laptop Stand,4,939.55,78452.42,0.3,219666.78,Credit Card,Delivered,False,West,2022-01-02,Budget
+ORD-00137,CUS-0038,2023-01-17,Home & Kitchen,Air Fryer,9,1140.92,95266.82,0.42,497292.8,Credit Card,Pending,True,Central,2019-08-09,Budget
+ORD-00138,CUS-0019,2024-01-26,Toys,Remote Car,5,1507.2,125851.2,0.14,541160.16,UPI,Delivered,False,West,2023-03-09,Budget
+ORD-00139,CUS-0062,2023-07-06,Toys,Puzzle 1000pc,2,676.06,56451.01,0.29,80160.43,Net Banking,Delayed,True,West,2023-01-07,New
+ORD-00140,CUS-0116,2024-01-09,Books,Python Cookbook,10,1192.625,99584.19,0.654,344561.3,Credit Card,Delayed,True,Central,2023-07-10,Premium
+ORD-00141,CUS-0071,2024-02-20,Home & Kitchen,Blender,7,545.35,45536.72,0.5720000000000001,136428.01,Credit Card,Returned,True,East,2020-08-05,New
+ORD-00142,CUS-0086,2023-11-11,Books,Atomic Habits,7,1192.625,99584.19,0.42,404311.81,Debit Card,Delivered,True,West,2018-03-31,Budget
+ORD-00143,CUS-0087,2022-03-20,Sports,Tennis Racket,3,39.27,3279.04,0.057,9276.4,Credit Card,Cancelled,True,South,2022-11-12,Budget
+ORD-00144,CUS-0108,2022-09-13,Toys,Doll House,3,296.48,24756.08,0.8540000000000001,10843.16,Cash On Delivery,Returned,True,Central,2020-06-01,Budget
+ORD-00145,CUS-0020,2023-07-27,Books,Python Cookbook,10,1192.625,99584.19,0.214,782731.73,Debit Card,Pending,False,North,2021-01-08,Budget
+ORD-00146,CUS-0024,2022-12-27,Toys,Puzzle 1000pc,2,676.06,56451.01,0.41,66612.19,Debit Card,Unknown,False,North,2018-10-26,Budget
+ORD-00147,CUS-0066,2024-02-07,Electronics,Laptop Stand,4,1448.47,120947.24,0.318,329944.07,Wallet,Unknown,True,South,2019-03-28,Premium
+ORD-00148,CUS-0010,2023-05-30,Electronics,Smart Watch,2,939.55,78452.42,0.25,117678.63,Credit Card,Unknown,False,Central,2022-11-26,New
+ORD-00149,CUS-0179,2024-12-08,Sports,Gym Gloves,7,204.02,17035.67,0.38,73934.81,Cash On Delivery,Delayed,False,North,2018-01-18,Budget
+ORD-00150,CUS-0191,2024-01-08,Toys,LEGO Set,8,211.7,17676.95,0.48,73536.11,Cash On Delivery,Returned,False,Central,2019-08-27,Standard
+ORD-00151,CUS-0188,2024-03-18,Home & Kitchen,Knife Set,1,545.35,45536.72,0.32299999999999995,30828.36,UPI,Shipped,True,South,2021-04-13,Budget
+ORD-00152,CUS-0076,2022-10-15,Sports,Tennis Racket,9,262.53,21921.25,0.06,185453.78,UPI,Pending,False,West,2023-06-03,Premium
+ORD-00153,CUS-0034,2023-08-26,Health,Massage Gun,1,1067.12,89104.52,0.13,77520.93,Credit Card,Returned,True,North,2018-01-26,New
+ORD-00154,CUS-0134,2023-05-21,Electronics,Smart Watch,6,939.55,78452.42,0.08900000000000001,428820.93,Credit Card,Delivered,True,North,2021-11-13,Premium
+ORD-00155,CUS-0138,2024-12-26,Clothing,Cotton T-Shirt,7,1282.865,107119.23,0.134,649356.77,UPI,Returned,False,South,2023-03-15,Unknown
+ORD-00156,CUS-0105,2023-07-06,Health,Resistance Bands,9,1067.12,89104.52,0.28,577397.29,Wallet,Shipped,True,South,2022-03-11,Unknown
+ORD-00157,CUS-0192,2023-04-01,Electronics,Smart Watch,6,939.55,78452.42,0.8590000000000001,66370.75,Cash On Delivery,Shipped,False,North,2023-04-01,Budget
+ORD-00158,CUS-0011,2022-07-31,Clothing,Running Shoes,7,1601.7,133741.95,0.17,777040.73,Credit Card,Cancelled,True,South,2018-08-01,Standard
+ORD-00159,CUS-0094,2024-04-09,Electronics,Phone Case,7,1718.99,143535.66,0.36,643039.76,Debit Card,Shipped,True,North,2018-04-10,Unknown
+ORD-00160,CUS-0162,2023-06-18,Home & Kitchen,Chopping Board,8,79.4,6629.9,0.531,24875.38,Debit Card,Shipped,False,Central,2020-07-31,Unknown
+ORD-00161,CUS-0006,2023-11-03,Books,Python Cookbook,1,1192.625,99584.19,0.41,58754.67,UPI,Unknown,False,West,2023-12-10,New
+ORD-00162,CUS-0087,2024-12-27,Sports,Tennis Racket,7,911.56,76115.26,0.131,463009.13,Net Banking,Delayed,False,Central,2019-01-19,New
+ORD-00163,CUS-0061,2024-09-16,Clothing,Winter Jacket,4,766.1,63969.35,0.14,220054.56,Wallet,Returned,False,North,2023-01-29,Standard
+ORD-00164,CUS-0127,2023-12-05,Home & Kitchen,Chopping Board,7,301.02,25135.17,0.44,98529.87,Wallet,Unknown,False,South,2019-08-13,Unknown
+ORD-00165,CUS-0102,2022-10-12,Books,Deep Work,3,1135.31,94798.38,0.11,253111.67,Net Banking,Returned,False,East,2020-03-01,New
+ORD-00166,CUS-0110,2022-12-18,Home & Kitchen,Coffee Maker,2,545.35,45536.72,0.1,81966.1,UPI,Unknown,False,South,2019-10-02,Budget
+ORD-00167,CUS-0112,2023-03-30,Toys,Doll House,10,217.74,18181.29,0.789,38362.52,Wallet,Cancelled,True,South,2021-01-09,Premium
+ORD-00168,CUS-0191,2023-05-12,Books,Clean Code,9,1192.625,99584.19,0.27,654268.13,Debit Card,Pending,False,East,2018-09-20,Premium
+ORD-00169,CUS-0012,2024-01-28,Health,Vitamin C 1000mg,7,1067.12,89104.52,0.19,505222.63,Cash On Delivery,Delayed,True,South,2023-06-23,Budget
+ORD-00170,CUS-0133,2023-03-04,Sports,Tennis Racket,6,911.56,76115.26,0.07,424723.15,Debit Card,Returned,True,East,2022-12-29,Budget
+ORD-00171,CUS-0178,2022-06-08,Health,Vitamin C 1000mg,6,1067.12,89104.52,0.35200000000000004,346438.37,Cash On Delivery,Delayed,True,West,2022-06-08,Budget
+ORD-00172,CUS-0025,2024-03-12,Home & Kitchen,Knife Set,1,545.35,45536.72,0.36,29143.5,Credit Card,Returned,True,East,2024-03-12,New
+ORD-00173,CUS-0030,2024-01-20,Sports,Tennis Racket,5,911.56,76115.26,0.28,274014.94,UPI,Unknown,False,East,2022-03-21,Standard
+ORD-00174,CUS-0192,2024-09-29,Books,Atomic Habits,10,1941.85,162144.48,0.07,1507943.66,Credit Card,Delayed,False,Central,2022-10-13,Budget
+ORD-00175,CUS-0033,2023-06-23,Books,Python Cookbook,5,1845.78,154122.63,0.0,770613.15,Net Banking,Delivered,True,South,2018-01-18,Standard
+ORD-00176,CUS-0110,2023-10-27,Health,Massage Gun,5,1067.12,89104.52,0.27,325231.5,UPI,Cancelled,True,East,2018-10-03,Budget
+ORD-00177,CUS-0005,2023-10-19,Sports,Cricket Bat,5,911.56,76115.26,0.9470000000000001,20170.54,Net Banking,Delivered,True,West,2019-09-13,Unknown
+ORD-00178,CUS-0011,2023-08-12,Health,Yoga Mat,1,1067.12,89104.52,0.23,68610.48,Cash On Delivery,Delivered,False,South,2018-07-20,Standard
+ORD-00179,CUS-0050,2023-04-05,Toys,Puzzle 1000pc,8,796.11,66475.18,0.04,510529.38,Credit Card,Delayed,False,North,2021-11-04,Budget
+ORD-00180,CUS-0015,2023-02-02,Toys,LEGO Set,7,173.86,14517.31,0.43,57924.07,Net Banking,Cancelled,False,South,2021-01-04,New
+ORD-00181,CUS-0134,2022-03-09,Sports,Badminton Set,7,911.56,76115.26,0.12,468870.0,Cash On Delivery,Cancelled,False,Central,2022-05-08,Budget
+ORD-00182,CUS-0053,2022-06-02,Books,Atomic Habits,4,100.88,8423.48,0.28,24259.62,UPI,Pending,True,East,2020-04-13,New
+ORD-00183,CUS-0093,2024-12-09,Electronics,USB Hub,5,596.76,49829.46,0.17,206792.26,Credit Card,Unknown,True,South,2020-05-20,Budget
+ORD-00184,CUS-0100,2024-09-18,Electronics,Wireless Earbuds,10,939.55,78452.42,0.05,745297.99,Cash On Delivery,Delivered,True,Central,2023-01-23,Budget
+ORD-00185,CUS-0102,2022-04-07,Home & Kitchen,Knife Set,4,319.35,26665.72,0.612,41385.2,Net Banking,Pending,True,Central,2022-04-10,Standard
+ORD-00186,CUS-0156,2024-12-04,Toys,Puzzle 1000pc,4,71.8,5995.3,0.903,2326.18,UPI,Cancelled,False,North,2023-09-18,Standard
+ORD-00187,CUS-0023,2023-04-29,Sports,Badminton Set,10,911.56,76115.26,0.24,578475.98,Debit Card,Shipped,True,North,2022-07-19,Budget
+ORD-00188,CUS-0196,2022-03-19,Sports,Gym Gloves,7,911.56,76115.26,0.23,410261.25,Cash On Delivery,Pending,True,West,2018-12-18,New
+ORD-00189,CUS-0007,2024-01-16,Toys,Puzzle 1000pc,6,816.12,68146.02,0.27,298479.57,Cash On Delivery,Pending,True,West,2022-05-11,Unknown
+ORD-00190,CUS-0099,2024-03-18,Books,Clean Code,1,42.34,3535.39,0.381,2188.41,Cash On Delivery,Unknown,True,East,2021-10-06,Premium
+ORD-00191,CUS-0040,2022-06-30,Home & Kitchen,Air Fryer,5,545.35,45536.72,0.0,227683.6,UPI,Pending,False,West,2021-03-17,Standard
+ORD-00192,CUS-0176,2023-08-25,Toys,Puzzle 1000pc,10,676.06,56451.01,0.091,513139.68,UPI,Pending,True,Central,2019-06-30,Budget
+ORD-00193,CUS-0117,2022-08-09,Health,Resistance Bands,7,1563.95,130589.82,0.4,548477.24,Net Banking,Shipped,True,West,2022-02-26,Premium
+ORD-00194,CUS-0019,2023-11-03,Health,Vitamin C 1000mg,3,1067.12,89104.52,0.68,85540.34,Credit Card,Shipped,False,North,2021-02-20,New
+ORD-00195,CUS-0083,2022-08-08,Home & Kitchen,Coffee Maker,8,1422.96,118817.16,0.04,912515.79,Cash On Delivery,Pending,False,Central,2018-08-01,Budget
+ORD-00196,CUS-0191,2022-12-22,Toys,Doll House,4,676.06,56451.01,0.46299999999999997,121256.77,Debit Card,Returned,False,South,2020-02-09,Standard
+ORD-00197,CUS-0055,2023-03-16,Health,Vitamin C 1000mg,3,765.95,63956.82,0.884,22256.97,Wallet,Cancelled,True,South,2023-03-16,Premium
+ORD-00198,CUS-0026,2024-01-09,Home & Kitchen,Air Fryer,3,310.22,25903.37,0.9109999999999999,6916.2,Credit Card,Shipped,True,North,2022-02-22,New
+ORD-00199,CUS-0045,2022-07-19,Toys,Doll House,7,676.06,56451.01,0.2,316125.66,UPI,Returned,False,North,2020-05-31,Premium
+ORD-00200,CUS-0197,2024-05-22,Home & Kitchen,Air Fryer,3,545.35,45536.72,0.02,133877.96,Net Banking,Delivered,True,North,2018-07-24,New
+ORD-00202,CUS-0066,2022-02-02,Toys,Puzzle 1000pc,2,380.71,31789.28,0.546,28864.67,Net Banking,Pending,True,North,2021-09-21,Premium
+ORD-00203,CUS-0088,2023-06-29,Health,Yoga Mat,2,1067.12,89104.52,0.07,165734.41,Net Banking,Cancelled,False,West,2022-05-23,Budget
+ORD-00204,CUS-0092,2022-08-12,Electronics,Wireless Earbuds,5,121.6,10153.6,0.0,50768.0,Credit Card,Returned,True,South,2023-05-01,New
+ORD-00205,CUS-0014,2022-06-28,Home & Kitchen,Air Fryer,3,545.35,45536.72,0.24,103823.72,Credit Card,Shipped,True,Central,2023-12-14,Budget
+ORD-00206,CUS-0111,2023-12-26,Health,Resistance Bands,5,1894.76,158212.46,0.865,106793.41,Credit Card,Returned,False,Central,2018-07-19,Unknown
+ORD-00207,CUS-0131,2024-07-24,Health,Yoga Mat,4,1067.12,89104.52,0.13,310083.73,Net Banking,Shipped,False,North,2023-11-16,New
+ORD-00208,CUS-0141,2024-12-19,Home & Kitchen,Air Fryer,7,545.35,45536.72,0.34,210379.65,Credit Card,Cancelled,True,South,2023-03-03,New
+ORD-00209,CUS-0047,2024-12-08,Electronics,Phone Case,3,939.55,78452.42,0.23600000000000002,179812.95,Net Banking,Pending,False,East,2020-11-11,New
+ORD-00210,CUS-0112,2022-04-05,Electronics,Wireless Earbuds,6,1461.02,121995.17,0.16,614855.66,UPI,Unknown,False,South,2018-09-08,New
+ORD-00211,CUS-0147,2022-09-27,Health,Vitamin C 1000mg,9,401.95,33562.82,0.414,177010.31,UPI,Pending,True,West,2018-09-09,New
+ORD-00212,CUS-0028,2022-01-14,Clothing,Cotton T-Shirt,6,1043.03,87093.0,0.4,313534.8,Net Banking,Shipped,False,South,2020-09-18,New
+ORD-00213,CUS-0125,2024-01-10,Clothing,Cotton T-Shirt,5,1249.1,104299.85,0.25,391124.44,Wallet,Returned,True,East,2021-11-28,Premium
+ORD-00214,CUS-0161,2023-04-27,Home & Kitchen,Air Fryer,3,23.59,1969.76,0.853,868.66,Net Banking,Unknown,False,North,2022-04-26,New
+ORD-00215,CUS-0125,2024-12-14,Books,Atomic Habits,2,1192.625,99584.19,0.912,17526.82,Wallet,Delivered,True,North,2021-10-24,Premium
+ORD-00216,CUS-0109,2023-12-15,Electronics,Phone Case,9,1149.37,95972.39,0.28,621901.09,Debit Card,Delayed,False,Central,2020-05-24,Standard
+ORD-00217,CUS-0196,2022-11-30,Home & Kitchen,Knife Set,9,434.97,36320.0,0.25,245160.0,Net Banking,Cancelled,True,East,2022-02-24,New
+ORD-00218,CUS-0144,2023-09-11,Toys,LEGO Set,1,463.3,38685.55,0.456,21044.94,UPI,Pending,False,North,2019-02-27,Budget
+ORD-00219,CUS-0165,2024-05-26,Books,Deep Work,9,1192.625,99584.19,0.13,779744.21,Cash On Delivery,Delayed,True,West,2022-06-17,New
+ORD-00220,CUS-0037,2022-04-30,Electronics,Wireless Earbuds,8,939.55,78452.42,0.38,389124.0,Debit Card,Cancelled,True,Central,2023-05-10,New
+ORD-00221,CUS-0160,2024-11-03,Electronics,Laptop Stand,10,1469.46,122699.91,0.243,928838.32,UPI,Pending,True,North,2022-03-08,Unknown
+ORD-00222,CUS-0054,2024-10-07,Sports,Tennis Racket,10,911.56,76115.26,0.42,441468.51,UPI,Returned,False,East,2021-12-13,Budget
+ORD-00223,CUS-0135,2024-06-24,Home & Kitchen,Blender,2,545.35,45536.72,0.27,66483.61,UPI,Pending,True,North,2018-07-24,New
+ORD-00224,CUS-0068,2023-09-04,Clothing,Denim Jeans,10,1865.97,155808.5,0.07,1449019.05,Net Banking,Delivered,False,West,2018-06-22,Premium
+ORD-00225,CUS-0075,2022-10-11,Home & Kitchen,Knife Set,7,545.35,45536.72,0.06,299631.62,Debit Card,Returned,False,East,2022-10-11,New
+ORD-00226,CUS-0192,2023-11-23,Books,Data Science Basics,3,1192.625,99584.19,0.44,167301.44,Credit Card,Pending,False,Central,2022-10-07,Budget
+ORD-00227,CUS-0011,2023-11-22,Sports,Football,4,911.56,76115.26,0.32,207033.51,Cash On Delivery,Returned,True,North,2022-07-31,Standard
+ORD-00228,CUS-0030,2023-11-27,Books,Python Cookbook,5,1192.625,99584.19,0.95,24896.05,UPI,Cancelled,True,North,2021-02-28,Standard
+ORD-00229,CUS-0062,2024-05-14,Books,Data Science Basics,2,502.0,41917.0,0.39,51138.74,Net Banking,Delayed,False,South,2022-12-03,New
+ORD-00230,CUS-0078,2023-12-10,Home & Kitchen,Knife Set,10,545.35,45536.72,0.42,264112.98,Cash On Delivery,Delivered,False,South,2023-01-21,Premium
+ORD-00231,CUS-0142,2023-08-13,Home & Kitchen,Chopping Board,10,425.17,35501.7,0.39,216560.37,Debit Card,Returned,False,Central,2020-12-10,Budget
+ORD-00232,CUS-0002,2024-10-25,Electronics,USB Hub,7,1883.42,157265.57,0.1,990773.09,Debit Card,Shipped,False,West,2019-09-01,Budget
+ORD-00233,CUS-0136,2023-09-16,Home & Kitchen,Coffee Maker,5,545.35,45536.72,0.893,24362.15,Cash On Delivery,Delivered,False,West,2018-06-02,New
+ORD-00234,CUS-0115,2022-09-01,Sports,Tennis Racket,4,1633.05,136359.67,0.25,409079.01,Credit Card,Returned,True,North,2023-03-10,New
+ORD-00235,CUS-0050,2024-05-26,Books,Clean Code,4,473.8,39562.3,0.27,115521.92,Net Banking,Delivered,False,North,2022-07-17,Budget
+ORD-00236,CUS-0088,2022-02-22,Home & Kitchen,Air Fryer,9,545.35,45536.72,0.33,274586.42,UPI,Shipped,False,Central,2022-02-22,Unknown
+ORD-00237,CUS-0077,2022-01-13,Toys,Board Game,6,676.06,56451.01,0.48,176127.15,Credit Card,Cancelled,False,South,2020-04-16,Standard
+ORD-00238,CUS-0061,2022-03-29,Sports,Cricket Bat,4,919.61,76787.44,0.37,193504.35,Wallet,Shipped,False,South,2019-02-26,Premium
+ORD-00239,CUS-0123,2023-09-21,Sports,Cricket Bat,3,186.28,15554.38,0.2,37330.51,Wallet,Unknown,False,South,2019-01-18,Standard
+ORD-00240,CUS-0171,2023-04-16,Clothing,Running Shoes,5,1915.44,159939.24,0.22,623763.04,Debit Card,Pending,True,Central,2022-12-20,New
+ORD-00241,CUS-0141,2023-04-21,Sports,Football,8,911.56,76115.26,0.019,597352.56,Credit Card,Cancelled,True,East,2022-05-14,Budget
+ORD-00242,CUS-0189,2023-04-30,Books,Atomic Habits,3,1192.625,99584.19,0.01,295765.04,Debit Card,Delayed,False,Central,2023-10-21,Standard
+ORD-00243,CUS-0136,2022-08-26,Clothing,Winter Jacket,6,1282.865,107119.23,0.47,340639.15,Debit Card,Pending,True,South,2019-04-08,Premium
+ORD-00244,CUS-0035,2023-10-12,Home & Kitchen,Chopping Board,1,545.35,45536.72,0.866,6101.92,Cash On Delivery,Pending,True,South,2023-04-10,Unknown
+ORD-00245,CUS-0105,2023-03-03,Books,Clean Code,6,1460.65,121964.28,0.48,380528.55,Net Banking,Unknown,False,South,2022-12-02,New
+ORD-00246,CUS-0012,2023-10-26,Sports,Cricket Bat,9,911.56,76115.26,0.27,500077.26,Wallet,Returned,True,West,2023-11-06,New
+ORD-00247,CUS-0055,2024-09-11,Sports,Cricket Bat,4,911.56,76115.26,0.07,283148.77,UPI,Delivered,False,West,2020-03-26,Premium
+ORD-00248,CUS-0060,2024-12-04,Home & Kitchen,Coffee Maker,4,545.35,45536.72,0.39,111109.6,Debit Card,Returned,False,North,2022-08-23,Standard
+ORD-00249,CUS-0166,2024-05-21,Electronics,Smart Watch,4,830.77,69369.3,0.46,149837.69,Cash On Delivery,Delayed,False,Central,2023-05-06,Standard
+ORD-00250,CUS-0096,2023-01-09,Books,Data Science Basics,5,1851.69,154616.12,0.33,517964.0,Wallet,Unknown,False,South,2021-08-07,Premium
+ORD-00251,CUS-0158,2023-08-05,Toys,LEGO Set,4,775.7,64770.95,0.43,147677.77,Net Banking,Shipped,True,West,2021-09-25,Standard
+ORD-00252,CUS-0186,2023-06-08,Clothing,Winter Jacket,1,1282.865,107119.23,0.045,102298.86,Credit Card,Shipped,True,North,2020-04-29,Budget
+ORD-00253,CUS-0032,2024-10-12,Electronics,Wireless Earbuds,4,939.55,78452.42,0.33,210252.49,Wallet,Delayed,True,West,2020-02-16,Premium
+ORD-00254,CUS-0014,2024-02-24,Clothing,Winter Jacket,2,1282.865,107119.23,0.23,164963.61,Credit Card,Delayed,False,North,2021-12-31,Premium
+ORD-00255,CUS-0027,2024-10-01,Electronics,Laptop Stand,2,1014.05,84673.18,0.13,147331.33,Cash On Delivery,Delivered,False,North,2018-02-10,Standard
+ORD-00256,CUS-0171,2024-10-20,Clothing,Running Shoes,6,1282.865,107119.23,0.03,623433.92,Net Banking,Delayed,True,South,2021-11-25,New
+ORD-00257,CUS-0095,2024-05-16,Clothing,Winter Jacket,9,1282.865,107119.23,0.35,626647.5,Wallet,Returned,True,North,2021-09-02,Premium
+ORD-00258,CUS-0116,2024-06-22,Books,Deep Work,8,1192.625,99584.19,0.27699999999999997,575994.95,Debit Card,Shipped,False,East,2019-07-09,Premium
+ORD-00259,CUS-0177,2024-04-26,Health,Yoga Mat,7,1426.66,119126.11,0.28,600395.59,Wallet,Delayed,True,South,2022-02-22,Budget
+ORD-00260,CUS-0178,2022-01-14,Home & Kitchen,Knife Set,1,545.35,45536.72,0.14,39161.58,UPI,Delayed,False,West,2022-02-02,New
+ORD-00261,CUS-0005,2024-01-21,Clothing,Cap,6,501.96,41913.66,0.085,230105.99,UPI,Returned,True,North,2020-10-10,Budget
+ORD-00262,CUS-0156,2022-12-10,Toys,Puzzle 1000pc,5,905.48,75607.58,0.614,145922.63,UPI,Shipped,False,Central,2023-09-17,New
+ORD-00263,CUS-0013,2023-08-13,Books,Data Science Basics,6,1589.89,132755.82,0.915,67705.47,Wallet,Pending,True,North,2021-03-02,Standard
+ORD-00264,CUS-0130,2022-05-23,Electronics,Smart Watch,8,264.33,22071.56,0.07,164212.41,Cash On Delivery,Returned,False,North,2022-01-02,Budget
+ORD-00265,CUS-0095,2023-03-24,Clothing,Winter Jacket,7,1958.76,163556.46,0.27,835773.51,Net Banking,Cancelled,True,South,2019-08-05,Standard
+ORD-00266,CUS-0145,2022-08-05,Health,Protein Powder,10,1064.18,88859.03,0.731,239030.79,Cash On Delivery,Returned,False,West,2023-04-02,Standard
+ORD-00267,CUS-0149,2023-01-25,Electronics,Smart Watch,5,939.55,78452.42,0.39299999999999996,238103.09,Wallet,Returned,False,East,2021-04-10,Standard
+ORD-00268,CUS-0182,2022-09-16,Sports,Cricket Bat,8,911.56,76115.26,0.409,359872.95,UPI,Cancelled,True,South,2018-06-27,Budget
+ORD-00269,CUS-0017,2022-10-21,Toys,Remote Car,6,1615.65,134906.78,0.09,736591.02,Net Banking,Delayed,False,North,2021-09-14,Standard
+ORD-00270,CUS-0075,2023-09-17,Electronics,Laptop Stand,8,1340.87,111962.64,0.04,859873.08,UPI,Unknown,True,South,2021-01-01,New
+ORD-00271,CUS-0074,2022-07-09,Sports,Football,7,911.56,76115.26,0.42,309027.96,UPI,Shipped,False,West,2022-10-19,Standard
+ORD-00272,CUS-0147,2024-02-12,Electronics,Smart Watch,10,939.55,78452.42,0.09,713917.02,Wallet,Returned,True,East,2023-10-06,Premium
+ORD-00273,CUS-0047,2022-04-07,Toys,Doll House,5,586.24,48951.04,0.643,87377.61,Wallet,Cancelled,True,West,2022-04-07,Standard
+ORD-00274,CUS-0005,2023-05-17,Books,Deep Work,6,1596.89,133340.32,0.11,712037.31,Net Banking,Delivered,True,West,2020-04-09,Standard
+ORD-00275,CUS-0183,2023-06-22,Toys,LEGO Set,4,676.06,56451.01,0.8220000000000001,40193.12,Credit Card,Returned,True,Central,2019-09-14,New
+ORD-00276,CUS-0116,2022-11-24,Clothing,Winter Jacket,6,1282.865,107119.23,0.03,623433.92,Net Banking,Unknown,False,South,2021-10-28,Premium
+ORD-00277,CUS-0066,2024-08-06,Clothing,Cap,4,1390.42,116100.07,0.434,262850.56,Cash On Delivery,Delivered,True,North,2019-10-08,Premium
+ORD-00278,CUS-0150,2022-02-19,Books,Clean Code,7,1198.36,100063.06,0.34,462291.34,Net Banking,Unknown,True,West,2020-01-03,Standard
+ORD-00279,CUS-0043,2022-12-05,Sports,Cricket Bat,6,990.51,82707.59,0.03,481358.17,UPI,Delayed,True,Central,2022-04-23,New
+ORD-00280,CUS-0104,2024-07-04,Books,Python Cookbook,10,1192.625,99584.19,0.07,926132.97,UPI,Cancelled,False,West,2022-02-27,Budget
+ORD-00281,CUS-0194,2022-06-28,Health,Protein Powder,8,1067.12,89104.52,0.177,586664.16,Net Banking,Unknown,False,Central,2021-07-21,New
+ORD-00282,CUS-0154,2022-12-29,Sports,Cricket Bat,5,911.56,76115.26,0.47,201705.44,Cash On Delivery,Delayed,True,South,2022-02-28,New
+ORD-00283,CUS-0181,2023-12-18,Sports,Cricket Bat,7,367.67,30700.44,0.39,131090.88,Credit Card,Unknown,False,South,2023-12-18,New
+ORD-00284,CUS-0147,2024-08-08,Health,Resistance Bands,7,1067.12,89104.52,0.3,436612.15,Cash On Delivery,Returned,False,East,2019-05-31,New
+ORD-00285,CUS-0160,2023-06-18,Electronics,USB Hub,10,303.56,25347.26,0.2,202778.08,Debit Card,Unknown,True,North,2022-02-27,New
+ORD-00286,CUS-0161,2023-06-29,Health,Massage Gun,9,1067.12,89104.52,0.36,513242.04,Net Banking,Shipped,False,South,2022-10-13,Budget
+ORD-00287,CUS-0108,2022-10-05,Clothing,Running Shoes,7,1282.865,107119.23,0.29,532382.57,Net Banking,Delivered,False,East,2020-09-04,New
+ORD-00288,CUS-0197,2022-11-13,Clothing,Winter Jacket,2,1282.865,107119.23,0.5820000000000001,89551.68,Debit Card,Returned,True,East,2023-03-29,Budget
+ORD-00289,CUS-0160,2022-03-08,Clothing,Cotton T-Shirt,7,1700.74,142011.79,0.0,994082.53,Wallet,Shipped,False,West,2018-01-02,Budget
+ORD-00290,CUS-0147,2022-10-19,Home & Kitchen,Coffee Maker,4,1818.0,151803.0,0.24,461481.12,Debit Card,Delayed,False,West,2023-04-17,Budget
+ORD-00291,CUS-0097,2022-04-07,Books,Deep Work,5,1386.25,115751.88,0.02,567184.21,Wallet,Cancelled,True,South,2018-02-02,Budget
+ORD-00292,CUS-0169,2024-07-17,Health,Protein Powder,3,1067.12,89104.52,0.25,200485.17,Debit Card,Pending,True,North,2020-05-07,Standard
+ORD-00293,CUS-0076,2023-05-09,Sports,Cricket Bat,2,911.56,76115.26,0.95,7611.53,Debit Card,Delivered,False,Central,2019-11-15,Standard
+ORD-00294,CUS-0142,2024-03-14,Books,Clean Code,3,1755.03,146545.0,0.01,435238.65,Credit Card,Shipped,True,East,2023-08-13,New
+ORD-00295,CUS-0165,2023-01-08,Sports,Tennis Racket,6,911.56,76115.26,0.11,406455.49,Credit Card,Unknown,True,South,2022-06-17,Premium
+ORD-00296,CUS-0155,2022-09-05,Home & Kitchen,Coffee Maker,5,545.35,45536.72,0.04,218576.26,UPI,Pending,False,South,2019-11-05,New
+ORD-00297,CUS-0195,2022-12-26,Toys,LEGO Set,6,676.06,56451.01,0.33,226933.06,Net Banking,Returned,True,West,2021-04-13,New
+ORD-00298,CUS-0154,2024-07-25,Home & Kitchen,Coffee Maker,1,46.52,3884.42,0.08,3573.67,Cash On Delivery,Shipped,True,East,2021-07-30,New
+ORD-00299,CUS-0191,2023-02-11,Electronics,Smart Watch,9,939.55,78452.42,0.1,635464.6,Net Banking,Returned,True,North,2023-05-24,Premium
+ORD-00300,CUS-0187,2023-03-21,Toys,LEGO Set,1,676.06,56451.01,0.51,27660.99,Net Banking,Unknown,False,East,2022-07-08,Standard
+ORD-00301,CUS-0174,2023-01-17,Home & Kitchen,Chopping Board,10,545.35,45536.72,0.39299999999999996,276407.89,Credit Card,Cancelled,True,West,2018-05-01,New
+ORD-00302,CUS-0174,2023-10-30,Sports,Gym Gloves,6,911.56,76115.26,0.07,424723.15,Debit Card,Delivered,False,North,2018-09-09,New
+ORD-00303,CUS-0195,2022-12-20,Electronics,USB Hub,10,939.55,78452.42,0.01,776678.96,Cash On Delivery,Returned,False,West,2022-12-18,Premium
+ORD-00304,CUS-0117,2023-03-15,Health,Protein Powder,5,996.19,83181.87,0.768,96490.97,Credit Card,Shipped,False,Central,2019-08-23,New
+ORD-00305,CUS-0023,2022-12-17,Home & Kitchen,Air Fryer,9,797.54,66594.59,0.37,377591.33,UPI,Unknown,False,Central,2022-12-17,Standard
+ORD-00306,CUS-0134,2024-05-24,Health,Massage Gun,2,1067.12,89104.52,0.5,89104.52,Net Banking,Shipped,True,Central,2021-02-15,Premium
+ORD-00307,CUS-0076,2022-06-04,Home & Kitchen,Blender,6,545.35,45536.72,0.802,54097.62,Cash On Delivery,Cancelled,True,East,2020-03-03,Budget
+ORD-00308,CUS-0038,2023-04-29,Home & Kitchen,Chopping Board,3,545.35,45536.72,0.48,71037.28,Credit Card,Pending,True,West,2021-04-03,Standard
+ORD-00309,CUS-0138,2022-10-22,Sports,Cricket Bat,7,950.96,79405.16,0.42,322384.95,Debit Card,Delivered,True,East,2020-06-06,Premium
+ORD-00310,CUS-0094,2022-12-08,Sports,Football,10,911.56,76115.26,0.13,662202.76,Net Banking,Delivered,False,Central,2021-11-29,Premium
+ORD-00311,CUS-0149,2024-01-15,Electronics,USB Hub,3,1136.64,94909.44,0.2,227782.66,Credit Card,Cancelled,False,South,2023-01-06,Budget
+ORD-00312,CUS-0099,2023-02-21,Clothing,Cap,6,1282.865,107119.23,0.41,379202.07,Cash On Delivery,Cancelled,False,North,2019-01-20,New
+ORD-00313,CUS-0164,2023-09-23,Health,Massage Gun,6,701.83,58602.8,0.15,298874.28,Debit Card,Cancelled,False,North,2022-10-16,New
+ORD-00314,CUS-0146,2024-05-05,Home & Kitchen,Coffee Maker,10,287.81,24032.14,0.09,218692.47,Debit Card,Pending,False,East,2023-04-29,Standard
+ORD-00315,CUS-0064,2024-09-28,Health,Massage Gun,7,1067.12,89104.52,0.05,592545.06,Net Banking,Cancelled,True,West,2024-09-28,Budget
+ORD-00316,CUS-0038,2024-10-06,Books,Clean Code,7,1147.55,95820.42,0.01,664035.51,Cash On Delivery,Pending,True,West,2022-11-15,Budget
+ORD-00317,CUS-0085,2022-11-27,Sports,Tennis Racket,5,911.56,76115.26,0.275,275917.82,Credit Card,Cancelled,True,East,2022-06-22,Budget
+ORD-00318,CUS-0145,2023-08-17,Sports,Football,8,911.56,76115.26,0.9059999999999999,57238.68,Debit Card,Returned,False,Central,2022-08-05,Budget
+ORD-00319,CUS-0027,2022-10-02,Clothing,Winter Jacket,3,1282.865,107119.23,0.33,215309.65,Net Banking,Unknown,True,South,2022-05-17,Budget
+ORD-00320,CUS-0076,2023-11-13,Health,Massage Gun,2,440.64,36793.44,0.28,52982.55,Net Banking,Returned,False,West,2022-03-27,Standard
+ORD-00321,CUS-0006,2023-04-06,Books,Clean Code,4,1192.625,99584.19,0.37,250952.16,Credit Card,Cancelled,True,North,2020-08-18,Unknown
+ORD-00322,CUS-0198,2024-10-17,Electronics,Laptop Stand,1,939.55,78452.42,0.4,47071.45,Cash On Delivery,Pending,False,South,2021-03-23,Premium
+ORD-00323,CUS-0129,2022-08-27,Sports,Cricket Bat,8,469.02,39163.17,0.44,175451.0,Credit Card,Returned,True,West,2018-03-07,Premium
+ORD-00324,CUS-0080,2024-04-07,Health,Yoga Mat,5,929.23,77590.7,0.31,267687.91,Net Banking,Pending,True,East,2022-02-10,New
+ORD-00325,CUS-0146,2024-06-17,Sports,Badminton Set,3,1293.28,107988.88,0.34,213817.98,Debit Card,Cancelled,False,East,2019-10-24,Premium
+ORD-00326,CUS-0159,2023-01-18,Books,Data Science Basics,4,1192.625,99584.19,0.32,270869.0,Net Banking,Cancelled,False,East,2019-07-21,Premium
+ORD-00327,CUS-0050,2022-12-24,Health,Protein Powder,6,1329.84,111041.64,0.16,559649.87,Net Banking,Delayed,False,North,2022-01-27,Budget
+ORD-00328,CUS-0045,2022-05-24,Health,Protein Powder,10,1067.12,89104.52,0.46,481164.41,UPI,Returned,False,North,2023-02-23,New
+ORD-00329,CUS-0049,2022-04-24,Sports,Badminton Set,2,911.56,76115.26,0.467,81138.87,Credit Card,Delayed,False,North,2020-03-31,Premium
+ORD-00330,CUS-0028,2023-05-20,Toys,Remote Car,5,1248.89,104282.32,0.556,231506.75,UPI,Delivered,False,East,2019-06-05,Budget
+ORD-00331,CUS-0048,2024-08-17,Clothing,Cap,3,1282.865,107119.23,0.142,275724.9,Debit Card,Delayed,True,East,2018-11-08,Premium
+ORD-00332,CUS-0058,2024-10-16,Home & Kitchen,Chopping Board,7,198.71,16592.28,0.363,73984.98,Debit Card,Returned,False,South,2023-08-31,Unknown
+ORD-00333,CUS-0076,2023-03-15,Health,Protein Powder,2,1449.08,120998.18,0.27,176657.34,Net Banking,Cancelled,True,West,2022-04-08,New
+ORD-00334,CUS-0037,2023-11-01,Electronics,Wireless Earbuds,5,1311.13,109479.36,0.19,443391.41,UPI,Delayed,False,West,2018-03-29,New
+ORD-00335,CUS-0199,2024-11-28,Toys,Remote Car,1,92.0,7682.0,0.664,2581.15,Net Banking,Delayed,True,East,2021-03-11,Premium
+ORD-00336,CUS-0111,2022-09-25,Home & Kitchen,Chopping Board,5,1410.22,117753.37,0.58,247282.08,Debit Card,Cancelled,True,Central,2020-09-23,Budget
+ORD-00337,CUS-0104,2022-02-27,Home & Kitchen,Knife Set,9,133.14,11117.19,0.42,58031.73,Net Banking,Cancelled,True,North,2022-02-27,New
+ORD-00338,CUS-0145,2022-10-03,Home & Kitchen,Chopping Board,10,357.68,29866.28,0.873,37930.18,Cash On Delivery,Delivered,False,North,2021-10-02,Premium
+ORD-00339,CUS-0144,2024-03-24,Home & Kitchen,Air Fryer,4,193.25,16136.38,0.29100000000000004,45762.77,Net Banking,Delivered,True,West,2019-04-14,New
+ORD-00340,CUS-0015,2023-01-21,Electronics,Wireless Earbuds,4,939.55,78452.42,0.877,38598.59,Debit Card,Shipped,True,Central,2021-09-08,Budget
+ORD-00341,CUS-0105,2022-03-19,Toys,Doll House,3,1499.62,125218.27,0.43,214123.24,Credit Card,Pending,False,North,2019-01-29,New
+ORD-00342,CUS-0160,2023-06-28,Health,Resistance Bands,7,1423.9,118895.65,0.6709999999999999,273816.68,Debit Card,Delayed,False,East,2018-10-11,New
+ORD-00343,CUS-0180,2024-09-28,Books,Atomic Habits,2,1192.625,99584.19,0.06,187218.28,Credit Card,Shipped,True,West,2019-09-13,Premium
+ORD-00344,CUS-0006,2024-11-08,Toys,Remote Car,5,676.06,56451.01,0.19,228626.59,Net Banking,Returned,False,Central,2018-02-06,Standard
+ORD-00345,CUS-0143,2024-10-28,Toys,Puzzle 1000pc,6,599.42,50051.57,0.525,142646.97,UPI,Delivered,False,North,2023-08-27,New
+ORD-00346,CUS-0122,2024-06-16,Sports,Cricket Bat,5,212.44,17738.74,0.16,74502.71,Debit Card,Delayed,False,West,2019-07-06,Budget
+ORD-00347,CUS-0040,2023-03-08,Home & Kitchen,Coffee Maker,4,545.35,45536.72,0.237,138978.07,Cash On Delivery,Returned,False,South,2022-06-30,Premium
+ORD-00348,CUS-0102,2024-11-19,Home & Kitchen,Knife Set,1,1114.76,93082.46,0.95,4654.12,Cash On Delivery,Shipped,True,North,2020-05-05,Standard
+ORD-00349,CUS-0164,2023-01-14,Home & Kitchen,Chopping Board,8,545.35,45536.72,0.49,185789.82,UPI,Shipped,False,East,2022-05-16,Standard
+ORD-00350,CUS-0031,2024-12-31,Home & Kitchen,Blender,10,1501.4,125366.9,0.28,902641.68,Wallet,Pending,False,South,2023-10-02,Standard
+ORD-00351,CUS-0118,2022-05-05,Books,Python Cookbook,7,1192.625,99584.19,0.139,600193.91,Debit Card,Delayed,False,South,2020-04-12,New
+ORD-00352,CUS-0196,2023-02-18,Sports,Football,4,911.56,76115.26,0.22,237479.61,Cash On Delivery,Unknown,True,Central,2021-07-29,Budget
+ORD-00353,CUS-0107,2023-07-24,Sports,Football,8,911.56,76115.26,0.733,162582.2,Debit Card,Shipped,True,South,2023-11-09,Budget
+ORD-00354,CUS-0008,2023-04-29,Health,Massage Gun,4,1067.12,89104.52,0.38,220979.21,Wallet,Delivered,True,Central,2020-04-27,New
+ORD-00355,CUS-0165,2022-06-17,Books,Clean Code,2,1192.625,99584.19,0.623,75086.48,Net Banking,Delayed,True,East,2023-07-09,New
+ORD-00356,CUS-0114,2023-10-19,Books,Clean Code,1,1192.625,99584.19,0.42,57758.83,Cash On Delivery,Returned,False,Central,2020-02-05,Standard
+ORD-00357,CUS-0045,2024-07-31,Electronics,Phone Case,1,939.55,78452.42,0.49,40010.73,Debit Card,Delayed,False,West,2021-07-03,Budget
+ORD-00358,CUS-0192,2023-12-12,Clothing,Winter Jacket,9,1499.12,125176.52,0.439,632016.25,Credit Card,Shipped,True,South,2022-07-09,Budget
+ORD-00359,CUS-0056,2023-07-03,Clothing,Running Shoes,2,1193.61,99666.44,0.22,155479.65,Debit Card,Delayed,False,South,2019-01-09,Standard
+ORD-00360,CUS-0080,2022-07-11,Toys,LEGO Set,8,439.33,36684.06,0.25,220104.36,Wallet,Cancelled,False,Central,2022-01-16,New
+ORD-00361,CUS-0144,2022-02-11,Sports,Cricket Bat,9,228.03,19040.5,0.413,100590.96,UPI,Pending,True,Central,2023-09-01,Premium
+ORD-00362,CUS-0186,2022-09-12,Sports,Badminton Set,6,911.56,76115.26,0.14,392754.74,Net Banking,Delayed,False,North,2022-05-06,New
+ORD-00363,CUS-0059,2023-12-15,Toys,Remote Car,3,1618.28,135126.38,0.07,377002.6,Debit Card,Delayed,False,East,2020-09-10,New
+ORD-00364,CUS-0134,2022-07-09,Sports,Badminton Set,3,154.83,12928.3,0.08,35682.11,Wallet,Delivered,True,North,2018-04-04,Standard
+ORD-00365,CUS-0156,2023-02-12,Home & Kitchen,Knife Set,2,39.13,3267.36,0.49200000000000005,3319.64,Net Banking,Delayed,False,Central,2019-01-11,Budget
+ORD-00366,CUS-0057,2023-07-22,Books,Python Cookbook,2,95.72,7992.62,0.47,8472.18,Wallet,Returned,True,West,2019-07-23,Budget
+ORD-00367,CUS-0084,2023-01-30,Sports,Tennis Racket,6,1225.41,102321.74,0.43,349940.35,Debit Card,Delayed,False,North,2022-09-30,Budget
+ORD-00368,CUS-0172,2023-02-07,Electronics,USB Hub,9,1592.7,132990.45,0.45,658302.73,Debit Card,Shipped,False,East,2019-08-23,Budget
+ORD-00369,CUS-0170,2024-05-01,Sports,Cricket Bat,8,911.56,76115.26,0.44,340996.36,Wallet,Cancelled,False,North,2019-08-05,Standard
+ORD-00370,CUS-0155,2022-06-19,Health,Vitamin C 1000mg,2,1875.63,156615.11,0.0,313230.22,UPI,Unknown,True,East,2022-05-29,Standard
+ORD-00371,CUS-0093,2024-10-20,Home & Kitchen,Coffee Maker,9,545.35,45536.72,0.38,254094.9,Cash On Delivery,Pending,False,North,2021-09-26,Budget
+ORD-00372,CUS-0167,2022-08-24,Clothing,Winter Jacket,5,1282.865,107119.23,0.71,155322.88,UPI,Delayed,False,South,2019-11-13,Premium
+ORD-00373,CUS-0063,2024-03-25,Sports,Cricket Bat,6,911.56,76115.26,0.2,365353.25,Wallet,Pending,True,West,2019-06-11,Standard
+ORD-00374,CUS-0134,2022-11-06,Sports,Cricket Bat,3,1152.86,96263.81,0.016,284170.77,Cash On Delivery,Returned,True,South,2018-01-11,New
+ORD-00375,CUS-0036,2022-08-25,Health,Resistance Bands,4,1305.12,108977.52,0.763,103310.69,Credit Card,Shipped,True,Central,2022-08-25,Budget
+ORD-00376,CUS-0169,2022-11-19,Clothing,Running Shoes,6,226.23,18890.2,0.28,81605.66,Wallet,Shipped,False,South,2018-03-27,New
+ORD-00377,CUS-0144,2024-07-31,Clothing,Denim Jeans,5,1282.865,107119.23,0.06,503460.38,Cash On Delivery,Delayed,False,West,2022-05-22,Budget
+ORD-00378,CUS-0194,2024-08-13,Sports,Tennis Racket,3,847.39,70757.06,0.2,169816.94,Net Banking,Delivered,False,North,2018-12-20,New
+ORD-00379,CUS-0005,2022-04-20,Toys,Puzzle 1000pc,7,1476.31,123271.88,0.01,854274.13,Credit Card,Shipped,False,East,2022-03-25,Premium
+ORD-00380,CUS-0073,2022-07-02,Clothing,Running Shoes,9,1413.93,118063.16,0.626,397400.6,Wallet,Unknown,True,Central,2022-07-02,Premium
+ORD-00381,CUS-0001,2022-08-19,Clothing,Denim Jeans,8,15.74,1314.29,0.41,6203.45,UPI,Cancelled,True,Central,2022-08-19,Unknown
+ORD-00382,CUS-0089,2024-04-04,Clothing,Running Shoes,5,1282.865,107119.23,0.34,353493.46,Credit Card,Pending,False,Central,2021-10-16,Standard
+ORD-00383,CUS-0105,2022-09-23,Health,Yoga Mat,5,1067.12,89104.52,0.825,77966.46,Credit Card,Cancelled,True,North,2020-05-03,Standard
+ORD-00384,CUS-0170,2022-03-27,Electronics,Wireless Earbuds,8,381.16,31826.86,0.722,70782.94,Credit Card,Delivered,True,Central,2023-07-23,Budget
+ORD-00385,CUS-0031,2022-03-07,Sports,Badminton Set,1,12.68,1058.78,0.055,1000.55,Wallet,Pending,False,North,2022-06-30,Budget
+ORD-00386,CUS-0037,2022-10-06,Toys,Doll House,2,656.64,54829.44,0.341,72265.2,Cash On Delivery,Returned,False,East,2022-04-08,Unknown
+ORD-00387,CUS-0178,2024-12-19,Clothing,Winter Jacket,8,543.95,45419.82,0.27,265251.75,Cash On Delivery,Cancelled,True,Central,2020-08-18,Budget
+ORD-00388,CUS-0145,2023-05-25,Health,Vitamin C 1000mg,4,1101.92,92010.32,0.42700000000000005,210887.65,Debit Card,Delayed,False,East,2022-08-05,Budget
+ORD-00389,CUS-0157,2023-03-15,Clothing,Cap,3,1870.96,156225.16,0.5,234337.74,Credit Card,Pending,True,East,2022-12-04,Premium
+ORD-00390,CUS-0112,2023-08-25,Electronics,Wireless Earbuds,1,1850.19,154490.86,0.12,135951.96,UPI,Delayed,False,Central,2020-04-02,Unknown
+ORD-00391,CUS-0088,2023-01-30,Sports,Football,9,1321.67,110359.44,0.81,188714.64,Cash On Delivery,Returned,True,South,2022-02-22,Premium
+ORD-00392,CUS-0008,2024-02-18,Electronics,Phone Case,7,939.55,78452.42,0.28300000000000003,393752.7,UPI,Pending,True,North,2018-08-21,Premium
+ORD-00393,CUS-0141,2023-03-03,Clothing,Running Shoes,6,1282.865,107119.23,0.11,572016.69,Cash On Delivery,Pending,False,East,2018-03-08,New
+ORD-00394,CUS-0038,2022-01-28,Electronics,Laptop Stand,3,939.55,78452.42,0.06,221235.82,Credit Card,Returned,True,West,2022-01-28,Budget
+ORD-00395,CUS-0104,2024-07-21,Electronics,Laptop Stand,4,1513.79,126401.46,0.36,323587.74,Debit Card,Cancelled,False,West,2022-12-22,New
+ORD-00396,CUS-0152,2024-12-02,Books,Clean Code,8,1716.3,143311.05,0.48,596173.97,Debit Card,Returned,True,East,2019-04-12,Budget
+ORD-00397,CUS-0196,2022-11-03,Books,Clean Code,8,1688.45,140985.58,0.875,140985.58,Debit Card,Delivered,False,South,2021-06-22,Unknown
+ORD-00398,CUS-0092,2022-12-27,Electronics,Wireless Earbuds,8,939.55,78452.42,0.602,249792.51,Debit Card,Shipped,False,North,2018-07-03,Premium
+ORD-00399,CUS-0140,2022-07-04,Toys,LEGO Set,3,1347.98,112556.33,0.265,248186.71,Credit Card,Cancelled,False,North,2022-07-04,Budget
+ORD-00400,CUS-0174,2022-02-16,Health,Protein Powder,10,1067.12,89104.52,0.95,44552.26,Debit Card,Delayed,True,Central,2021-10-07,Premium
+ORD-00401,CUS-0038,2024-03-19,Electronics,Wireless Earbuds,7,817.98,68301.33,0.15,406392.91,Credit Card,Shipped,False,Central,2018-09-22,Standard
+ORD-00402,CUS-0112,2022-10-15,Toys,Doll House,7,1013.79,84651.46,0.09,539229.8,Debit Card,Delayed,False,South,2020-07-01,Budget
+ORD-00403,CUS-0170,2022-01-18,Sports,Cricket Bat,6,911.56,76115.26,0.023,446187.65,Wallet,Cancelled,False,West,2018-07-27,Unknown
+ORD-00404,CUS-0069,2023-10-31,Clothing,Denim Jeans,7,1282.865,107119.23,0.18,614864.38,UPI,Delivered,False,East,2020-07-31,Standard
+ORD-00405,CUS-0024,2022-04-11,Books,Data Science Basics,4,1192.625,99584.19,0.38,246968.79,Credit Card,Shipped,False,Central,2020-12-11,Budget
+ORD-00406,CUS-0141,2023-08-11,Home & Kitchen,Blender,4,1106.54,92396.09,0.21,291971.64,Wallet,Cancelled,False,North,2022-12-22,Premium
+ORD-00407,CUS-0098,2022-09-21,Health,Vitamin C 1000mg,8,6.64,554.44,0.22,3459.71,UPI,Unknown,False,South,2022-10-06,New
+ORD-00408,CUS-0147,2023-02-01,Toys,LEGO Set,1,383.79,32046.46,0.596,12946.77,UPI,Shipped,True,Central,2020-09-20,Premium
+ORD-00409,CUS-0097,2023-12-18,Home & Kitchen,Chopping Board,2,406.24,33921.04,0.27899999999999997,48914.14,Wallet,Delayed,False,North,2022-06-02,Standard
+ORD-00410,CUS-0089,2022-05-16,Health,Massage Gun,5,1435.21,119840.04,0.2,479360.16,Debit Card,Cancelled,True,South,2023-12-27,Budget
+ORD-00411,CUS-0105,2023-03-16,Toys,Remote Car,1,202.8,16933.8,0.07,15748.43,Cash On Delivery,Delayed,True,South,2023-09-28,New
+ORD-00412,CUS-0162,2023-12-09,Sports,Gym Gloves,1,701.91,58609.48,0.146,50052.5,Cash On Delivery,Unknown,True,Central,2019-07-29,Budget
+ORD-00413,CUS-0019,2024-10-13,Home & Kitchen,Blender,6,924.87,77226.64,0.027000000000000003,450849.12,UPI,Cancelled,False,West,2023-03-09,Premium
+ORD-00414,CUS-0056,2022-07-19,Sports,Football,3,911.56,76115.26,0.902,22377.89,Debit Card,Cancelled,True,South,2018-10-01,New
+ORD-00415,CUS-0004,2024-07-18,Clothing,Cotton T-Shirt,8,1417.95,118398.82,0.34,625145.77,Debit Card,Returned,True,West,2021-05-26,Standard
+ORD-00416,CUS-0144,2022-10-18,Home & Kitchen,Coffee Maker,9,545.35,45536.72,0.22899999999999998,315979.3,Debit Card,Cancelled,True,Central,2020-11-16,Premium
+ORD-00417,CUS-0124,2023-01-26,Sports,Cricket Bat,2,988.55,82543.92,0.22,128768.52,UPI,Pending,False,East,2018-01-16,Budget
+ORD-00418,CUS-0110,2024-06-01,Sports,Cricket Bat,1,911.56,76115.26,0.48,39579.94,Net Banking,Delivered,False,Central,2022-12-18,Standard
+ORD-00419,CUS-0026,2023-10-31,Electronics,Smart Watch,6,939.55,78452.42,0.48,244771.55,Cash On Delivery,Delivered,False,East,2018-12-28,Premium
+ORD-00420,CUS-0173,2024-01-21,Clothing,Denim Jeans,6,1651.92,137935.32,0.35,537947.75,Debit Card,Delayed,True,East,2021-11-29,Standard
+ORD-00421,CUS-0176,2023-09-21,Books,Atomic Habits,9,17.52,1462.92,0.44,7373.12,Cash On Delivery,Returned,False,Central,2020-05-18,Standard
+ORD-00422,CUS-0038,2023-03-11,Clothing,Running Shoes,1,1282.865,107119.23,0.13,93193.73,UPI,Returned,True,North,2018-04-02,Budget
+ORD-00423,CUS-0197,2023-06-16,Home & Kitchen,Coffee Maker,1,498.49,41623.92,0.45,22893.16,Wallet,Shipped,False,East,2022-11-08,Premium
+ORD-00424,CUS-0049,2022-11-16,Home & Kitchen,Chopping Board,1,545.35,45536.72,0.11,40527.68,Cash On Delivery,Cancelled,True,Central,2022-04-24,New
+ORD-00425,CUS-0136,2022-10-16,Books,Data Science Basics,3,1192.625,99584.19,0.32,203151.75,Debit Card,Shipped,True,North,2022-08-26,Premium
+ORD-00426,CUS-0081,2022-04-21,Home & Kitchen,Blender,8,237.97,19870.5,0.21,125581.56,Debit Card,Cancelled,False,Central,2023-08-26,New
+ORD-00427,CUS-0147,2022-09-10,Health,Yoga Mat,3,1067.12,89104.52,0.48,139003.05,UPI,Delayed,False,Central,2019-07-26,Budget
+ORD-00428,CUS-0087,2022-11-28,Books,Atomic Habits,3,1161.21,96961.04,0.17,241432.99,Debit Card,Shipped,False,North,2019-05-27,Budget
+ORD-00429,CUS-0193,2023-04-18,Health,Yoga Mat,2,1067.12,89104.52,0.01,176426.95,Credit Card,Shipped,False,East,2019-07-28,Unknown
+ORD-00430,CUS-0031,2024-10-10,Books,Deep Work,5,1192.625,99584.19,0.10400000000000001,446137.17,UPI,Unknown,False,South,2020-08-11,Standard
+ORD-00431,CUS-0065,2022-05-04,Electronics,Phone Case,3,360.5,30101.75,0.39,55086.2,Net Banking,Cancelled,True,Central,2022-07-30,Budget
+ORD-00432,CUS-0050,2022-05-06,Electronics,Phone Case,6,1981.4,165446.9,0.28,714730.61,Cash On Delivery,Unknown,True,West,2018-04-28,Premium
+ORD-00433,CUS-0199,2022-06-24,Home & Kitchen,Knife Set,8,545.35,45536.72,0.05,346079.07,Cash On Delivery,Shipped,True,West,2022-07-20,Premium
+ORD-00434,CUS-0069,2024-05-22,Sports,Tennis Racket,4,911.56,76115.26,0.34,200944.29,Credit Card,Cancelled,True,North,2022-10-16,New
+ORD-00435,CUS-0103,2022-02-15,Health,Massage Gun,2,1070.06,89350.01,0.95,8935.0,Debit Card,Cancelled,True,East,2019-07-02,Unknown
+ORD-00436,CUS-0139,2023-04-13,Health,Vitamin C 1000mg,7,1067.12,89104.52,0.17,517697.26,Net Banking,Returned,True,West,2023-07-22,Premium
+ORD-00437,CUS-0039,2022-09-17,Home & Kitchen,Air Fryer,1,1151.62,96160.27,0.14,82697.83,Debit Card,Delayed,True,South,2022-06-19,Budget
+ORD-00438,CUS-0062,2024-12-23,Sports,Football,10,911.56,76115.26,0.06,715483.44,Net Banking,Delivered,False,East,2023-12-15,Premium
+ORD-00439,CUS-0151,2023-12-03,Toys,Doll House,5,412.26,34423.71,0.18,141137.21,UPI,Shipped,False,West,2020-06-06,New
+ORD-00440,CUS-0198,2023-06-19,Electronics,Phone Case,4,690.14,57626.69,0.03,223591.56,UPI,Delayed,False,North,2020-08-25,New
+ORD-00441,CUS-0080,2022-01-16,Toys,Remote Car,10,676.06,56451.01,0.2,451608.08,Debit Card,Delayed,False,East,2023-11-25,Premium
+ORD-00442,CUS-0131,2023-08-08,Sports,Tennis Racket,2,1258.41,105077.24,0.248,158036.17,Credit Card,Cancelled,False,West,2018-04-11,Premium
+ORD-00443,CUS-0070,2023-05-27,Electronics,Laptop Stand,4,939.55,78452.42,0.07,291843.0,Debit Card,Returned,True,North,2022-06-13,Standard
+ORD-00444,CUS-0161,2022-09-13,Home & Kitchen,Knife Set,7,1773.76,148108.96,0.872,132705.63,UPI,Delivered,False,West,2022-09-13,Standard
+ORD-00445,CUS-0011,2024-01-14,Books,Data Science Basics,9,1192.625,99584.19,0.45,492941.74,Credit Card,Delayed,True,Central,2022-07-31,New
+ORD-00446,CUS-0008,2024-10-13,Toys,Board Game,2,676.06,56451.01,0.49,57580.03,Debit Card,Unknown,True,East,2019-10-13,New
+ORD-00447,CUS-0043,2024-07-13,Home & Kitchen,Coffee Maker,8,545.35,45536.72,0.429,208011.74,UPI,Pending,False,Central,2022-10-08,Standard
+ORD-00448,CUS-0123,2024-05-16,Books,Atomic Habits,3,1192.625,99584.19,0.18,244977.11,Credit Card,Unknown,True,South,2022-11-17,New
+ORD-00449,CUS-0193,2022-05-13,Clothing,Running Shoes,1,1282.865,107119.23,0.01,106048.04,Debit Card,Shipped,False,South,2023-10-10,New
+ORD-00450,CUS-0058,2024-06-25,Toys,LEGO Set,4,971.44,81115.24,0.377,202139.18,Net Banking,Unknown,True,North,2018-02-15,New
+ORD-00451,CUS-0001,2023-12-14,Sports,Football,2,911.56,76115.26,0.25,114172.89,Credit Card,Shipped,True,East,2020-03-08,Standard
+ORD-00452,CUS-0002,2023-08-07,Toys,Remote Car,4,676.06,56451.01,0.22,176127.15,Debit Card,Unknown,True,West,2022-06-15,Standard
+ORD-00453,CUS-0171,2022-12-20,Toys,Puzzle 1000pc,7,676.06,56451.01,0.905,37539.92,Net Banking,Delayed,False,West,2022-06-07,New
+ORD-00454,CUS-0132,2023-05-30,Toys,Puzzle 1000pc,10,676.06,56451.01,0.38,349996.26,Debit Card,Shipped,False,Central,2019-11-24,Premium
+ORD-00455,CUS-0112,2022-08-06,Books,Deep Work,6,814.23,67988.2,0.19,330422.65,Net Banking,Pending,True,Central,2018-01-03,Budget
+ORD-00456,CUS-0154,2023-05-30,Sports,Football,6,1907.45,159272.08,0.49,487372.56,Net Banking,Unknown,True,East,2021-08-04,Standard
+ORD-00457,CUS-0101,2024-06-08,Home & Kitchen,Air Fryer,3,545.35,45536.72,0.33,91528.81,Net Banking,Delivered,False,East,2020-09-17,New
+ORD-00458,CUS-0100,2022-08-15,Home & Kitchen,Blender,9,545.35,45536.72,0.49,209013.54,Debit Card,Delivered,True,West,2019-03-11,Standard
+ORD-00459,CUS-0017,2022-05-02,Clothing,Denim Jeans,7,1282.865,107119.23,0.305,521135.05,Cash On Delivery,Unknown,True,East,2021-08-17,Premium
+ORD-00460,CUS-0015,2024-11-19,Books,Atomic Habits,3,1192.625,99584.19,0.41,176264.02,Net Banking,Delivered,True,Central,2023-05-07,Standard
+ORD-00461,CUS-0030,2022-03-21,Toys,LEGO Set,1,416.48,34776.08,0.05,33037.28,Net Banking,Unknown,True,South,2023-03-20,Premium
+ORD-00462,CUS-0196,2022-02-24,Books,Deep Work,10,1192.625,99584.19,0.17,826548.78,Debit Card,Delayed,True,South,2022-11-12,New
+ORD-00463,CUS-0100,2023-04-16,Health,Vitamin C 1000mg,3,1553.93,129753.16,0.7390000000000001,101596.72,Credit Card,Delayed,True,South,2023-07-25,Budget
+ORD-00464,CUS-0129,2024-07-09,Clothing,Cotton T-Shirt,10,1282.865,107119.23,0.31,739122.69,Net Banking,Shipped,True,East,2022-01-29,Standard
+ORD-00465,CUS-0052,2023-07-20,Electronics,Smart Watch,8,24.7,2062.45,0.48,8579.79,Net Banking,Shipped,False,North,2020-09-02,Standard
+ORD-00466,CUS-0020,2024-09-28,Books,Data Science Basics,4,1192.625,99584.19,0.25,298752.57,Credit Card,Cancelled,True,East,2022-02-21,Premium
+ORD-00467,CUS-0021,2024-05-17,Books,Data Science Basics,6,1192.625,99584.19,0.13,519829.47,Cash On Delivery,Cancelled,False,West,2018-04-11,Budget
+ORD-00468,CUS-0172,2022-03-29,Books,Clean Code,3,1929.88,161144.98,0.28,348073.16,Debit Card,Shipped,True,South,2018-05-01,Budget
+ORD-00469,CUS-0050,2022-01-27,Home & Kitchen,Coffee Maker,6,1672.21,139629.54,0.04,804266.15,Wallet,Pending,True,North,2021-04-06,Standard
+ORD-00470,CUS-0157,2022-07-19,Toys,Board Game,10,332.23,27741.2,0.27,202510.76,UPI,Delayed,True,East,2022-12-11,Budget
+ORD-00471,CUS-0086,2024-07-06,Sports,Gym Gloves,6,1922.55,160532.92,0.47,510494.69,Debit Card,Pending,False,South,2022-05-07,Standard
+ORD-00472,CUS-0007,2022-10-31,Clothing,Cotton T-Shirt,4,1282.865,107119.23,0.37,269940.46,Credit Card,Pending,True,Central,2023-01-06,Premium
+ORD-00473,CUS-0013,2022-03-04,Sports,Football,4,1107.99,92517.16,0.9440000000000001,20723.84,Debit Card,Cancelled,False,East,2020-11-02,Premium
+ORD-00474,CUS-0017,2023-12-03,Home & Kitchen,Coffee Maker,3,41.07,3429.34,0.2,8230.42,Credit Card,Returned,False,East,2018-10-14,Premium
+ORD-00475,CUS-0097,2024-08-07,Toys,Remote Car,3,676.06,56451.01,0.25,127014.77,UPI,Unknown,False,West,2021-12-14,Standard
+ORD-00476,CUS-0136,2023-05-02,Electronics,Laptop Stand,3,720.35,60149.22,0.35,117290.98,Debit Card,Delayed,True,Central,2021-12-08,Premium
+ORD-00477,CUS-0015,2022-03-28,Books,Data Science Basics,8,1541.49,128714.42,0.778,228596.81,UPI,Unknown,True,West,2023-12-29,Budget
+ORD-00478,CUS-0157,2024-07-16,Home & Kitchen,Chopping Board,4,1114.78,93084.13,0.48,193614.99,UPI,Cancelled,False,West,2022-02-03,New
+ORD-00479,CUS-0166,2023-05-20,Health,Vitamin C 1000mg,10,1750.49,146165.92,0.14,1257026.91,UPI,Cancelled,True,West,2019-04-13,New
+ORD-00480,CUS-0072,2024-08-04,Books,Data Science Basics,4,1192.625,99584.19,0.872,50987.11,Wallet,Delayed,False,South,2023-11-23,Budget
+ORD-00481,CUS-0021,2023-11-12,Books,Clean Code,9,1335.18,111487.53,0.44,561897.15,Credit Card,Delayed,True,South,2023-11-12,Premium
+ORD-00482,CUS-0076,2022-04-08,Sports,Gym Gloves,10,911.56,76115.26,0.43,433856.98,Wallet,Unknown,True,West,2022-01-18,Premium
+ORD-00483,CUS-0162,2024-10-01,Electronics,Wireless Earbuds,10,527.51,44047.08,0.26,325948.39,UPI,Cancelled,False,South,2018-01-18,New
+ORD-00484,CUS-0156,2023-07-19,Home & Kitchen,Chopping Board,3,545.35,45536.72,0.4,81966.1,Wallet,Unknown,True,South,2020-01-23,Budget
+ORD-00485,CUS-0019,2023-09-07,Toys,Doll House,1,1968.57,164375.6,0.24,124925.46,Cash On Delivery,Delivered,True,South,2021-09-01,Premium
+ORD-00486,CUS-0189,2024-03-31,Clothing,Denim Jeans,5,1282.865,107119.23,0.07,498104.42,Net Banking,Shipped,False,East,2020-12-01,New
+ORD-00487,CUS-0083,2022-08-22,Home & Kitchen,Air Fryer,6,1577.66,131734.61,0.1,711366.89,Net Banking,Delivered,True,Central,2023-06-01,Budget
+ORD-00488,CUS-0014,2022-02-20,Clothing,Winter Jacket,8,99.25,8287.38,0.02,64973.06,Debit Card,Delayed,True,East,2023-07-06,Standard
+ORD-00489,CUS-0117,2024-06-10,Toys,Doll House,4,676.06,56451.01,0.4,135482.42,Net Banking,Returned,True,South,2023-03-12,New
+ORD-00490,CUS-0105,2023-12-16,Home & Kitchen,Air Fryer,6,545.35,45536.72,0.25,204915.24,Debit Card,Returned,False,East,2020-08-12,New
+ORD-00491,CUS-0199,2024-12-17,Books,Atomic Habits,4,1192.625,99584.19,0.5,199168.38,Wallet,Delayed,False,Central,2019-02-08,New
+ORD-00492,CUS-0046,2024-07-04,Sports,Cricket Bat,3,1291.87,107871.14,0.06,304196.61,UPI,Shipped,True,Central,2020-03-14,Premium
+ORD-00493,CUS-0162,2024-05-29,Health,Protein Powder,4,1067.12,89104.52,0.43,203158.31,Debit Card,Delivered,False,South,2019-05-21,New
+ORD-00494,CUS-0134,2023-06-04,Home & Kitchen,Chopping Board,7,777.87,64952.14,0.15,386465.23,Cash On Delivery,Returned,False,East,2022-03-09,New
+ORD-00495,CUS-0051,2022-03-02,Electronics,Smart Watch,7,1118.13,93363.86,0.7490000000000001,164040.3,Debit Card,Shipped,False,South,2018-02-24,Standard
+ORD-00496,CUS-0150,2022-04-09,Health,Vitamin C 1000mg,2,1067.12,89104.52,0.27,130092.6,UPI,Delivered,False,West,2023-09-09,Premium
+ORD-00497,CUS-0114,2022-01-12,Home & Kitchen,Chopping Board,9,866.83,72380.31,0.08,599308.97,Wallet,Unknown,False,South,2018-05-28,Standard
+ORD-00498,CUS-0165,2023-02-12,Sports,Tennis Racket,6,911.56,76115.26,0.4,274014.94,Wallet,Cancelled,True,Central,2021-02-01,Premium
+ORD-00499,CUS-0106,2024-04-04,Home & Kitchen,Blender,1,1828.39,152670.56,0.7340000000000001,40610.37,Credit Card,Delayed,True,North,2018-04-05,New
+ORD-00500,CUS-0161,2024-06-19,Sports,Gym Gloves,8,911.56,76115.26,0.18,499316.11,Debit Card,Unknown,True,South,2021-11-12,New

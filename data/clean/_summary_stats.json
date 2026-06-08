@@ -1,0 +1,204 @@
+{
+  "totals": {
+    "revenue_inr": 142761137.73,
+    "revenue_inr_cr": 14.28,
+    "orders": 496,
+    "customers": 185,
+    "aov_inr": 287824.87,
+    "return_rate_pct": 48.59,
+    "anchor_date": "2024-12-31",
+    "n_dup_orders_removed": 4,
+    "n_imputed_price": 251,
+    "n_backfilled_customer_since": 65
+  },
+  "one_time_buyers": {
+    "count": 44,
+    "pct_customers": 23.8,
+    "pct_revenue": 8.5,
+    "revenue_inr_l": 120.84
+  },
+  "tiers": [
+    {
+      "rfm_tier": "Loyal",
+      "customers": 40,
+      "revenue_inr": 43709677.09,
+      "avg_recency": 312.875,
+      "avg_frequency": 4.125,
+      "pct_customers": 21.6,
+      "pct_revenue": 30.6
+    },
+    {
+      "rfm_tier": "Champions",
+      "customers": 27,
+      "revenue_inr": 42972791.8,
+      "avg_recency": 93.62962962962963,
+      "avg_frequency": 4.444444444444445,
+      "pct_customers": 14.6,
+      "pct_revenue": 30.1
+    },
+    {
+      "rfm_tier": "Potential",
+      "customers": 41,
+      "revenue_inr": 22881588.36,
+      "avg_recency": 197.6341463414634,
+      "avg_frequency": 2.1951219512195124,
+      "pct_customers": 22.2,
+      "pct_revenue": 16.0
+    },
+    {
+      "rfm_tier": "Lost",
+      "customers": 39,
+      "revenue_inr": 13260546.290000001,
+      "avg_recency": 704.8717948717949,
+      "avg_frequency": 1.2307692307692308,
+      "pct_customers": 21.1,
+      "pct_revenue": 9.3
+    },
+    {
+      "rfm_tier": "At Risk",
+      "customers": 17,
+      "revenue_inr": 10435096.67,
+      "avg_recency": 542.1176470588235,
+      "avg_frequency": 2.2941176470588234,
+      "pct_customers": 9.2,
+      "pct_revenue": 7.3
+    },
+    {
+      "rfm_tier": "New",
+      "customers": 21,
+      "revenue_inr": 9501437.52,
+      "avg_recency": 91.04761904761905,
+      "avg_frequency": 1.619047619047619,
+      "pct_customers": 11.4,
+      "pct_revenue": 6.7
+    }
+  ],
+  "categories": [
+    {
+      "product_category": "Books",
+      "orders": 74,
+      "revenue_inr_l": 248.68,
+      "return_rate_pct": 52.7
+    },
+    {
+      "product_category": "Sports",
+      "orders": 84,
+      "revenue_inr_l": 226.35,
+      "return_rate_pct": 48.8
+    },
+    {
+      "product_category": "Clothing",
+      "orders": 58,
+      "revenue_inr_l": 226.08,
+      "return_rate_pct": 51.7
+    },
+    {
+      "product_category": "Electronics",
+      "orders": 66,
+      "revenue_inr_l": 211.54,
+      "return_rate_pct": 48.5
+    },
+    {
+      "product_category": "Health",
+      "orders": 63,
+      "revenue_inr_l": 194.93,
+      "return_rate_pct": 54.0
+    },
+    {
+      "product_category": "Home & Kitchen",
+      "orders": 80,
+      "revenue_inr_l": 162.02,
+      "return_rate_pct": 43.8
+    },
+    {
+      "product_category": "Toys",
+      "orders": 71,
+      "revenue_inr_l": 158.02,
+      "return_rate_pct": 42.3
+    }
+  ],
+  "heat_top": [
+    {
+      "product_category": "Clothing",
+      "region": "East",
+      "orders": 14,
+      "revenue_inr_l": 54.75,
+      "return_rate_pct": 71.4
+    },
+    {
+      "product_category": "Books",
+      "region": "West",
+      "orders": 16,
+      "revenue_inr_l": 62.49,
+      "return_rate_pct": 68.8
+    },
+    {
+      "product_category": "Sports",
+      "region": "South",
+      "orders": 20,
+      "revenue_inr_l": 54.1,
+      "return_rate_pct": 65.0
+    },
+    {
+      "product_category": "Books",
+      "region": "North",
+      "orders": 11,
+      "revenue_inr_l": 36.77,
+      "return_rate_pct": 63.6
+    },
+    {
+      "product_category": "Clothing",
+      "region": "Central",
+      "orders": 8,
+      "revenue_inr_l": 30.06,
+      "return_rate_pct": 62.5
+    },
+    {
+      "product_category": "Health",
+      "region": "West",
+      "orders": 13,
+      "revenue_inr_l": 59.53,
+      "return_rate_pct": 61.5
+    },
+    {
+      "product_category": "Health",
+      "region": "South",
+      "orders": 13,
+      "revenue_inr_l": 41.86,
+      "return_rate_pct": 61.5
+    },
+    {
+      "product_category": "Clothing",
+      "region": "North",
+      "orders": 12,
+      "revenue_inr_l": 34.04,
+      "return_rate_pct": 58.3
+    }
+  ],
+  "discount_buckets": [
+    {
+      "discount_bucket": "<=10%",
+      "orders": 92,
+      "return_rate_pct": 48.9,
+      "avg_revenue_inr": 414460.49978260865
+    },
+    {
+      "discount_bucket": "10-30%",
+      "orders": 165,
+      "return_rate_pct": 47.3,
+      "avg_revenue_inr": 355284.44024242426
+    },
+    {
+      "discount_bucket": "30-50%",
+      "orders": 159,
+      "return_rate_pct": 49.1,
+      "avg_revenue_inr": 244401.61798742137
+    },
+    {
+      "discount_bucket": ">50%",
+      "orders": 80,
+      "return_rate_pct": 50.0,
+      "avg_revenue_inr": 89362.273125
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Pinned to the versions used to produce data/clean/transactions_clean.csv
+# and data/clean/customer_rfm_scores.csv.
+# Re-running build_clean_rfm.py with these versions yields byte-identical outputs.
+pandas>=2.0,<4.0
+numpy>=1.24,<3.0
