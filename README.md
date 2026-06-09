@@ -39,15 +39,24 @@ This project answers Priya's question in two artefacts: a 1.5-page [Insights Rep
 3_Ecommerce/
 ├── 03_ecommerce_customer_transactions.csv   # raw data (500 rows, intentionally messy)
 ├── 03_ecommerce_project_brief.md            # original problem brief
-├── build_clean_rfm.py                       # single-file cleaning + RFM script (seeded)
+├── build_clean_rfm.py                       # cleaning + RFM script (seeded)
+├── build_dashboard.py                       # renders 3-page dashboard as PNG
 ├── data/
 │   └── clean/
 │       ├── transactions_clean.csv           # 496 cleaned rows, INR added
 │       ├── customer_rfm_scores.csv          # 185 customers, R/F/M scores + tier
-│       └── _summary_stats.json              # machine-readable KPIs for downstream tools
+│       └── _summary_stats.json              # machine-readable KPIs
 ├── docs/
-│   ├── DATA_DICTIONARY.md                   # raw schema, every cleaning rule, RFM formula
+│   ├── DATA_DICTIONARY.md                   # schema + every cleaning rule + RFM formula
 │   └── INSIGHTS_REPORT.md                   # 1.5-page stakeholder narrative
+├── dashboards/
+│   └── POWER_BI_GUIDE.md                    # step-by-step .pbix build recipe
+├── screenshots/
+│   ├── dashboard_01_executive.png
+│   ├── dashboard_02_customer_segments.png
+│   └── dashboard_03_products_regions.png
+├── requirements.txt                         # pandas · numpy · matplotlib · seaborn
+├── LICENSE                                  # MIT
 └── README.md                                # you are here
 ```
 
@@ -70,49 +79,68 @@ You will see KPIs print to stdout and two cleaned CSVs land in `data/clean/`. Th
 
 ---
 
-## 📊 Power BI dashboard (mock layout)
+## 📊 Dashboard
 
-> *Phase 4 deliverable — `.pbix` to be built on top of `transactions_clean.csv` + `customer_rfm_scores.csv`. Screenshots will be embedded here when published.*
+Three pages styled to match the planned Power BI build. Images below are rendered with `build_dashboard.py` (Python + matplotlib + seaborn) so the README has visuals **right now**, without requiring Power BI Desktop to view. A step-by-step `.pbix` build guide for the same layout lives in [`dashboards/POWER_BI_GUIDE.md`](dashboards/POWER_BI_GUIDE.md).
 
-**Page 1 — Executive**
-- KPI tiles: Total Revenue (₹ Cr) · Orders · Return Rate % · AOV
-- Monthly revenue trend line (Jan 2022 → Dec 2024)
-- Top 3 revenue categories card
+### Page 1 — Executive Overview
 
-**Page 2 — Customer Segments**
-- Donut: RFM tier distribution (by customer count and by revenue)
-- Heatmap: tier × region
-- Drill-through customer list with R/F/M scores + last-order date
+![Executive Overview Dashboard](screenshots/dashboard_01_executive.png)
 
-**Page 3 — Products & Regions**
-- Bar: revenue by product category
-- Heatmap: return rate by category × region
-- Scatter: discount band vs avg order value
+4 KPI tiles (Revenue ₹14.28 Cr · 496 orders · 185 customers · 48.6% return rate), 36-month revenue trend, and the dual category bars surfacing the Books→Toys revenue stack alongside the return-rate gradient (Health worst at 54%, Toys best at 42%).
 
-**Key DAX measures**
+### Page 2 — Customer Segments (RFM)
+
+![Customer Segments Dashboard](screenshots/dashboard_02_customer_segments.png)
+
+Donut breaks revenue by RFM tier; the clustered bars next to it expose the punchline of the project — Champions are 14.6% of the base but drive 30.1% of revenue, while Lost (21.1% of base) drive only 9.3%. The bottom row maps customers across regions and overlays Recency × Frequency × Monetary as a bubble scatter.
+
+### Page 3 — Products & Regions
+
+![Products and Regions Dashboard](screenshots/dashboard_03_products_regions.png)
+
+Category revenue bar + return-rate heatmap surface the Clothing × East / Books × West / Sports × South margin-leak concentrations. The bottom-left combo chart isolates discount-efficacy: AOV collapses 78% from the shallow to the deep band while return rate moves barely 1 pp — evidence to cap promo depth at 30%.
+
+---
+
+### Reproduce the dashboards
+
+```bash
+pip install -r requirements.txt
+python build_dashboard.py
+# → screenshots/dashboard_01_executive.png
+# → screenshots/dashboard_02_customer_segments.png
+# → screenshots/dashboard_03_products_regions.png
+```
+
+### Rebuild as a live Power BI `.pbix`
+
+Open [`dashboards/POWER_BI_GUIDE.md`](dashboards/POWER_BI_GUIDE.md) for the ~90-minute build recipe: data load, model relationships, DAX measures, visual placements, and an export checklist.
+
+**Key DAX measures** (full list in the guide):
+
 ```dax
-Total Revenue (INR Cr) =
-    DIVIDE( SUM( transactions[net_revenue_inr] ), 10000000 )
+Total Revenue (Cr) =
+    DIVIDE( SUM( Transactions[net_revenue_inr] ), 10000000 )
 
 Return Rate % =
     DIVIDE(
-        CALCULATE( COUNTROWS( transactions ), transactions[return_flag] = TRUE ),
-        COUNTROWS( transactions )
-    )
+        CALCULATE( COUNTROWS( Transactions ), Transactions[return_flag] = TRUE ),
+        COUNTROWS( Transactions )
+    ) * 100
 
 Active Customers =
-    DISTINCTCOUNT( transactions[customer_id] )
+    DISTINCTCOUNT( Transactions[customer_id] )
 
-AOV (INR) =
-    DIVIDE( SUM( transactions[net_revenue_inr] ),
-            DISTINCTCOUNT( transactions[order_id] ) )
+AOV (L) =
+    DIVIDE( SUM( Transactions[net_revenue_inr] ),
+            DISTINCTCOUNT( Transactions[order_id] ) ) / 100000
 
 Champions Revenue Share =
     DIVIDE(
-        CALCULATE( SUM( rfm[monetary_inr] ),
-                   rfm[rfm_tier] = "Champions" ),
-        SUM( rfm[monetary_inr] )
-    )
+        CALCULATE( SUM( RFM[monetary_inr] ), RFM[rfm_tier] = "Champions" ),
+        SUM( RFM[monetary_inr] )
+    ) * 100
 ```
 
 ---
@@ -147,7 +175,7 @@ Three steps: (1) Schedule `build_clean_rfm.py` as a daily job. (2) Push `custome
 
 ## 🛣 Roadmap (what would make this Phase 2)
 
-- **`.pbix` published** with embedded screenshots in this README.
+- **Live `.pbix`** committed to `dashboards/BrightCart_RFM.pbix` (recipe in [POWER_BI_GUIDE.md](dashboards/POWER_BI_GUIDE.md)). Python PNGs currently stand in as embedded previews.
 - **CLTV regression** ranking At-Risk customers by expected recovery value rather than flat per-tier budget.
 - **`pytest` data-validation suite**: assert no `$` symbols, no negatives, all dates parseable, every customer in exactly one tier.
 - **GitHub Actions** to re-run the pipeline on every push and surface KPI drift.

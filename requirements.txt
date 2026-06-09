@@ -3,3 +3,6 @@
 # Re-running build_clean_rfm.py with these versions yields byte-identical outputs.
 pandas>=2.0,<4.0
 numpy>=1.24,<3.0
+# Used by build_dashboard.py to render screenshots/dashboard_*.png
+matplotlib>=3.7,<4.0
+seaborn>=0.13,<0.14
