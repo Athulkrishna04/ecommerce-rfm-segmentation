@@ -43,3 +43,5 @@ scratch/
 # NOTE: data/clean/*.csv and _summary_stats.json ARE tracked deliberately —
 # they are part of the portfolio deliverable so recruiters can inspect outputs
 # without running the pipeline.
+
+ecommerce-rfm-segmentation/
